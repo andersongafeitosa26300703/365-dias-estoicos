@@ -76,6 +76,15 @@ vertical (1080x1920, uns 40 s) e a lamina muda nas pausas da fala; a capa e a la
 `"narracao_formato"` ausente continuam com o narrado curto. O texto da voz vem de `narracao.texto_do_dia(entry)`. Cada video
 gasta cerca de 540 creditos da ElevenLabs, o dobro do narrado curto.
 
+## Mudancas a partir do dia 63 (teste de formatos)
+Decididas em 2026-12-03 depois de comparar com os maiores perfis estoicos e com as metricas do proprio perfil:
+- **Gancho de trabalho na frente:** `hook`/`hook2` abrem a primeira lamina e a legenda com uma situacao de trabalho; a citacao vem como apoio.
+- **Feed alternado (`feed_alterna_a_partir_do_dia`):** dias impares saem em cartao unico com o trabalho na frente (`render_cartao_trabalho`),
+  dias pares em carrossel. `data/posted.json` registra o `formato` de cada dia para comparar alcance (`.github/workflows/metricas.yml`).
+- **Reel narrado curto (`narracao_curta_a_partir_do_dia`):** a partir do dia 63 volta o narrado curto (citacao, autor e "No trabalho",
+  15 a 25 s), que gasta cerca da metade dos creditos da ElevenLabs. Antes dessa data vale `narracao_formato: "carrossel"`.
+- **Pergunta de reflexao:** o campo `pergunta` de `data/calendar.json` fecha a legenda, antes do pedido de envio.
+
 ## Observações
 - O agendador do GitHub pode atrasar de alguns minutos até ~30 min em horários de pico. Se precisar de hora exata, dá para trocar por outro agendador.
 - Se uma execução falhar, o GitHub envia e-mail. Para reenviar um dia: Run workflow com o campo `day`.

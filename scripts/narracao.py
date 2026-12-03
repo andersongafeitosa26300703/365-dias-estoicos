@@ -49,12 +49,19 @@ def texto_narracao(entry):
     return " ".join(partes)
 
 
+def formato_longo(entry, cfg):
+    """True se o video do dia e o Reel narrado do carrossel (~40 s): config narracao_formato = "carrossel", dia com gancho
+    e antes de narracao_curta_a_partir_do_dia (a partir dele volta o narrado curto, de 15 a 25 s)."""
+    corte = cfg.get("narracao_curta_a_partir_do_dia")
+    if corte and entry["day"] >= corte:
+        return False
+    return cfg.get("narracao_formato") == "carrossel" and reel_carrossel_usa(entry)
+
+
 def texto_do_dia(entry, cfg=None):
-    """Texto da voz do dia: o do carrossel narrado (config narracao_formato = "carrossel", dia com gancho) ou o curto."""
+    """Texto da voz do dia: o do carrossel narrado ou o curto (citacao, autor e No trabalho)."""
     cfg = cfg if cfg is not None else json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-    if cfg.get("narracao_formato") == "carrossel" and reel_carrossel_usa(entry):
-        return texto_carrossel(entry)
-    return texto_narracao(entry)
+    return texto_carrossel(entry) if formato_longo(entry, cfg) else texto_narracao(entry)
 
 
 def voz_do_autor(autor):
@@ -128,7 +135,7 @@ def gerar(dia, audio=None, forcar=False):
         return destino
     voz_id, modelo, nome_voz = voz_do_autor(entry["author"])
     # Formato "carrossel": o Reel le as 5 laminas do carrossel (so em dias com gancho); senao, o narrado curto
-    longo = cfg.get("narracao_formato") == "carrossel" and reel_carrossel_usa(entry)
+    longo = formato_longo(entry, cfg)
     if audio is None:
         audio = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / f"narracao-{dia:03d}.mp3"
         gerar_voz(texto_do_dia(entry, cfg), voz_id, modelo, audio)
