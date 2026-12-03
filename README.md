@@ -78,7 +78,7 @@ gasta cerca de 540 creditos da ElevenLabs, o dobro do narrado curto.
 
 ## Mudancas a partir do dia 63 (teste de formatos)
 Decididas em 2026-12-03 depois de comparar com os maiores perfis estoicos e com as metricas do proprio perfil:
-- **Gancho de trabalho na frente:** `hook`/`hook2` abrem a primeira lamina e a legenda com uma situacao de trabalho; a citacao vem como apoio.
+- **Gancho de trabalho na frente:** `hook`/`hook2` abrem a primeira lamina e a legenda com a *situacao* ou a tensao de trabalho, sem dar a resposta (a acao fica so no "No trabalho"); a citacao vem como apoio.
 - **Feed alternado (`feed_alterna_a_partir_do_dia`):** dias impares saem em cartao unico com o trabalho na frente (`render_cartao_trabalho`),
   dias pares em carrossel. `data/posted.json` registra o `formato` de cada dia para comparar alcance (`.github/workflows/metricas.yml`).
 - **Reel narrado curto (`narracao_curta_a_partir_do_dia`):** a partir do dia 63 volta o narrado curto (citacao, autor e "No trabalho",
