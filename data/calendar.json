@@ -1045,7 +1045,8 @@
     ],
     "apply": "Faça o trabalho bem feito mesmo sem ninguém conferir: a medição, o detalhe da obra, o registro.",
     "hook": "Ninguém vai conferir essa medição.",
-    "hook2": "Faça bem feito mesmo assim."
+    "hook2": "Faça bem feito mesmo assim.",
+    "pergunta": "Que detalhe da sua obra ninguém vai conferir hoje, e o que você faria diferente se alguém fosse conferir?"
   },
   {
     "day": 64,
@@ -1063,7 +1064,8 @@
     ],
     "apply": "Mantenha o mesmo padrão com o diretor e com o servente. Seu caráter não depende da plateia.",
     "hook": "Um padrão com o diretor, outro com o servente.",
-    "hook2": "Caráter não depende de plateia."
+    "hook2": "Caráter não depende de plateia.",
+    "pergunta": "Em que situação você muda o padrão conforme quem está na sala, e o que isso custa à confiança da equipe?"
   },
   {
     "day": 65,
@@ -1080,8 +1082,9 @@
       "#marcoaurelio"
     ],
     "apply": "Em vez de debater como um bom líder age, resolva hoje um problema da equipe sem ser cobrado.",
-    "hook": "Você já debateu liderança o bastante.",
-    "hook2": "Resolva um problema da equipe."
+    "hook": "Há um problema na equipe que ninguém assumiu.",
+    "hook2": "Resolva sem esperar cobrança.",
+    "pergunta": "Qual problema da equipe todo mundo comenta e ninguém resolveu, e o que você faria hoje sem ser cobrado?"
   },
   {
     "day": 66,
@@ -1099,7 +1102,8 @@
     ],
     "apply": "Antes de pedir mais verba ou ferramenta, veja se o que já tem resolve. O necessário costuma bastar.",
     "hook": "Antes de pedir mais verba, olhe o que já tem.",
-    "hook2": "O necessário costuma bastar."
+    "hook2": "O necessário costuma bastar.",
+    "pergunta": "Que pedido de verba ou ferramenta você faria hoje, e o que já está disponível que resolveria parte dele?"
   },
   {
     "day": 67,
@@ -1117,7 +1121,8 @@
     ],
     "apply": "Não pregue qualidade na reunião: entregue um trabalho exemplar e deixe a equipe copiar.",
     "hook": "Qualidade não se prega em reunião.",
-    "hook2": "Entregue e deixe a equipe copiar."
+    "hook2": "Entregue e deixe a equipe copiar.",
+    "pergunta": "Que padrão de qualidade você cobra da equipe e ainda não mostra no seu próprio trabalho entregue?"
   },
   {
     "day": 68,
@@ -1134,8 +1139,9 @@
       "#marcoaurelio"
     ],
     "apply": "Cansaço e chuva na obra não cancelam o dever. Cumpra primeiro a tarefa que você vem enrolando.",
-    "hook": "Cansaço não cancela o dever.",
-    "hook2": "Comece pela tarefa que enrola."
+    "hook": "Choveu na obra e a tarefa chata ficou.",
+    "hook2": "Comece por ela, não pela fácil.",
+    "pergunta": "Qual tarefa você vem enrolando por cansaço, e o que muda no seu dia se ela for a primeira da lista?"
   },
   {
     "day": 69,
@@ -1152,8 +1158,9 @@
       "#seneca"
     ],
     "apply": "Teste um dia sem a ferramenta ou o conforto de sempre. Muitas vezes o medo era maior que a falta.",
-    "hook": "E se a falta doer menos do que o medo dela?",
-    "hook2": "Teste um dia com pouco."
+    "hook": "Dá para trabalhar um dia sem a ferramenta?",
+    "hook2": "Teste e meça a falta.",
+    "pergunta": "Qual ferramenta do seu trabalho você acha indispensável, e o que de fato faltaria se ficasse um dia sem ela?"
   },
   {
     "day": 70,
@@ -1171,7 +1178,8 @@
     ],
     "apply": "Quando o prazo estourar, evite culpar o cliente ou o fornecedor. Pergunte o que você pode ajustar.",
     "hook": "O prazo estourou e a culpa já tem dono.",
-    "hook2": "Veja o que você pode ajustar."
+    "hook2": "Veja o que você pode ajustar.",
+    "pergunta": "No último prazo que estourou, qual parte dependia só de você, e que ajuste estava ao seu alcance?"
   },
   {
     "day": 71,
@@ -1189,7 +1197,8 @@
     ],
     "apply": "Trate o projeto problemático como treino. Quem passou por obra difícil resolve a próxima com calma.",
     "hook": "Projeto problemático também é treino.",
-    "hook2": "O próximo você resolve com calma."
+    "hook2": "O próximo você resolve com calma.",
+    "pergunta": "Que projeto difícil do passado te deixou mais preparado, e o que ele ensinou que você usa hoje?"
   },
   {
     "day": 72,
@@ -1207,7 +1216,8 @@
     ],
     "apply": "Trate o estagiário, o terceirizado e o ajudante com o mesmo respeito que dá ao diretor.",
     "hook": "Repare em como você trata o estagiário.",
-    "hook2": "O respeito é o mesmo do diretor."
+    "hook2": "O respeito é o mesmo do diretor.",
+    "pergunta": "Como você trata quem não pode retribuir no trabalho, como o ajudante ou o terceirizado, comparado ao diretor?"
   },
   {
     "day": 73,
@@ -1225,7 +1235,8 @@
     ],
     "apply": "Se o time ri da sua exigência de qualidade ou segurança, mantenha. Princípio não depende de aplauso.",
     "hook": "Riram da sua exigência de segurança.",
-    "hook2": "Mantenha assim mesmo."
+    "hook2": "Mantenha assim mesmo.",
+    "pergunta": "Que exigência sua de qualidade ou segurança a equipe questiona, e o que a mantém de pé sem apoio?"
   },
   {
     "day": 74,
@@ -1245,7 +1256,8 @@
     "original": "Οὐχ ὁ λοιδορῶν ἢ ὁ τύπτων ὑβρίζει, ἀλλὰ τὸ δόγμα τὸ περὶ τούτων ὡς ὑβριζόντων.",
     "ref": "Manual, 20",
     "hook": "O chefe falou duro com você.",
-    "hook2": "Espere e extraia o que é útil."
+    "hook2": "Espere e extraia o que é útil.",
+    "pergunta": "Qual foi a última crítica dura que você recebeu, e que parte dela, tirado o tom, era realmente útil?"
   },
   {
     "day": 75,
@@ -1263,7 +1275,8 @@
     ],
     "apply": "Recebeu um e-mail irritante? Deixe em rascunho, espere uma hora e só então responda.",
     "hook": "Aquele e-mail irritante pode esperar.",
-    "hook2": "Deixe em rascunho por uma hora."
+    "hook2": "Deixe em rascunho por uma hora.",
+    "pergunta": "Que e-mail você respondeu irritado e se arrependeu, e como teria sido a resposta uma hora depois?"
   },
   {
     "day": 76,
@@ -1281,7 +1294,8 @@
     ],
     "apply": "Na reunião com o cliente, deixe-o terminar o pedido antes de propor. Ouvir evita retrabalho.",
     "hook": "Você propõe antes de o cliente terminar.",
-    "hook2": "Ouvir evita retrabalho."
+    "hook2": "Ouvir evita retrabalho.",
+    "pergunta": "Em qual reunião com cliente você respondeu antes de ele terminar, e que retrabalho isso gerou depois?"
   },
   {
     "day": 77,
@@ -1299,7 +1313,8 @@
     ],
     "apply": "Se assumiu uma chefia, mantenha o trato simples de antes. Autoridade se prova ouvindo a equipe.",
     "hook": "A chefia chegou. Que o trato não mude.",
-    "hook2": "Autoridade se prova ouvindo."
+    "hook2": "Autoridade se prova ouvindo.",
+    "pergunta": "Se assumisse uma chefia amanhã, o que você faria para continuar ouvindo a equipe como ouve hoje?"
   },
   {
     "day": 78,
@@ -1316,8 +1331,9 @@
       "#seneca"
     ],
     "apply": "Pense num profissional que você respeita e pergunte: o que ele faria nesta decisão do projeto?",
-    "hook": "Pense no profissional que você mais respeita.",
-    "hook2": "O que ele faria nesta decisão?"
+    "hook": "Decisão difícil no projeto, sem consenso.",
+    "hook2": "O que quem você admira faria?",
+    "pergunta": "Se quem você admira no trabalho decidisse a questão que está na sua mesa, o que ele faria diferente?"
   },
   {
     "day": 79,
@@ -1335,7 +1351,8 @@
     ],
     "apply": "Na decisão de hoje, use um só teste: é o certo? Se for, siga firme, mesmo com crítica de bastidor.",
     "hook": "Crítica de bastidor não é critério.",
-    "hook2": "O teste é um só: é o certo."
+    "hook2": "O teste é um só: é o certo.",
+    "pergunta": "Que decisão sua hoje está sendo pressionada por crítica de bastidor, e qual a resposta ao teste: é o certo?"
   },
   {
     "day": 80,
@@ -1353,7 +1370,8 @@
     ],
     "apply": "Dê um pouco mais de cuidado à rotina: o desenho conferido, a planilha limpa, o diário de obra em dia.",
     "hook": "Seu trabalho comum merece mais cuidado.",
-    "hook2": "Desenho conferido, diário em dia."
+    "hook2": "Desenho conferido, diário em dia.",
+    "pergunta": "Que rotina do seu trabalho você faz no automático, e que cuidado extra elevaria a qualidade da entrega?"
   },
   {
     "day": 81,
@@ -1370,8 +1388,9 @@
       "#seneca"
     ],
     "apply": "Ajude um colega sem alarde e, na próxima reunião, credite em voz alta quem te ajudou no projeto.",
-    "hook": "Favor feito não se anuncia.",
-    "hook2": "Favor recebido, sim."
+    "hook": "Você ajudou um colega e ninguém soube.",
+    "hook2": "Credite quem te ajudou.",
+    "pergunta": "Quem te ajudou num projeto recente sem receber crédito, e como você pode reconhecê-lo na próxima reunião?"
   },
   {
     "day": 82,
@@ -1389,7 +1408,8 @@
     ],
     "apply": "Pressão para entregar algo irregular? Diga não com calma. Integridade não entra na negociação.",
     "hook": "Pediram que você entregasse algo irregular.",
-    "hook2": "Diga não, com calma."
+    "hook2": "Diga não, com calma.",
+    "pergunta": "Que pedido para entregar algo irregular você já recebeu, e como seria recusar com calma sem romper a relação?"
   },
   {
     "day": 83,
@@ -1407,7 +1427,8 @@
     ],
     "apply": "Colega entregou errado? Considere que ele não sabia fazer melhor e ofereça ajuda em vez de bronca.",
     "hook": "O colega entregou errado.",
-    "hook2": "Ofereça ajuda em vez de bronca."
+    "hook2": "Ofereça ajuda em vez de bronca.",
+    "pergunta": "Que erro recente de um colega você tratou com bronca, e o que mudaria se perguntasse o que ele não sabia?"
   },
   {
     "day": 84,
@@ -1424,8 +1445,9 @@
       "#seneca"
     ],
     "apply": "Resista ao impulso de checar o celular a cada minuto. Decida você quando olhar as mensagens.",
-    "hook": "Quem decide a hora de olhar o celular?",
-    "hook2": "Que seja você, não o impulso."
+    "hook": "Uma mensagem apita no meio da tarefa.",
+    "hook2": "Você decide quando olhar.",
+    "pergunta": "Quantas vezes por hora você larga uma tarefa por causa de mensagem, e que horário fixo reservaria para elas?"
   },
   {
     "day": 85,
@@ -1443,7 +1465,8 @@
     ],
     "apply": "Aquela reunião chata ou o cliente exigente escondem uma oportunidade. Aponte uma e aproveite.",
     "hook": "O cliente exigente esconde uma oportunidade.",
-    "hook2": "Aponte uma e aproveite."
+    "hook2": "Aponte uma e aproveite.",
+    "pergunta": "Que cliente exigente hoje esconde um ganho concreto para você, seja aprendizado, contato ou processo melhor?"
   },
   {
     "day": 86,
@@ -1461,7 +1484,8 @@
     ],
     "apply": "Diante do e-mail agressivo ou da cobrança, respire por três segundos e responda com calma.",
     "hook": "Três segundos antes de responder à cobrança.",
-    "hook2": "A calma é o seu refúgio."
+    "hook2": "A calma é o seu refúgio.",
+    "pergunta": "Qual cobrança te fez responder rápido demais, e que resposta você daria depois de três segundos de pausa?"
   },
   {
     "day": 87,
@@ -1478,8 +1502,9 @@
       "#seneca"
     ],
     "apply": "Escolha um princípio e aplique hoje numa situação real: uma negociação, um feedback, um prazo apertado.",
-    "hook": "Ler estoicismo não muda o seu dia.",
-    "hook2": "Aplicar um princípio muda."
+    "hook": "Negociação, feedback ou prazo apertado hoje?",
+    "hook2": "Escolha um princípio e aplique.",
+    "pergunta": "Em qual situação desta semana, negociação, feedback ou prazo, você aplicaria um princípio estoico e como?"
   },
   {
     "day": 88,
@@ -1497,7 +1522,8 @@
     ],
     "apply": "Entregar no prazo exige esforço agora; atalho vira retrabalho depois. Escolha o trabalho bem feito.",
     "hook": "O atalho de hoje é o retrabalho de amanhã.",
-    "hook2": "Escolha o trabalho bem feito."
+    "hook2": "Escolha o trabalho bem feito.",
+    "pergunta": "Que atalho você tomou num prazo e virou retrabalho, e quanto teria custado fazer certo desde o início?"
   },
   {
     "day": 89,
@@ -1515,7 +1541,8 @@
     ],
     "apply": "Veja quem está sobrecarregado na equipe e ofereça ajuda antes que ele peça.",
     "hook": "Você sabe quem está sobrecarregado na equipe.",
-    "hook2": "Ofereça ajuda antes do pedido."
+    "hook2": "Ofereça ajuda antes do pedido.",
+    "pergunta": "Quem na equipe está sobrecarregado agora, e que ajuda concreta você pode oferecer antes de ele pedir?"
   },
   {
     "day": 90,
@@ -1533,7 +1560,8 @@
     ],
     "apply": "Registre e assine só o que você mostraria ao cliente e ao chefe. Transparência vale ouro.",
     "hook": "Assine só o que mostraria ao cliente.",
-    "hook2": "E ao chefe também."
+    "hook2": "E ao chefe também.",
+    "pergunta": "Que registro ou assinatura sua você hesitaria em mostrar ao cliente ou ao chefe, e o que precisa corrigir?"
   },
   {
     "day": 91,
@@ -1551,7 +1579,8 @@
     ],
     "apply": "Pare de esperar o projeto ideal para mostrar o seu melhor. Escolha a tarefa de hoje e capriche.",
     "hook": "O projeto ideal não vai chegar.",
-    "hook2": "Capriche na tarefa de hoje."
+    "hook2": "Capriche na tarefa de hoje.",
+    "pergunta": "Que tarefa de hoje receberia seu melhor se você parasse de esperar um projeto digno de mostrar seu valor?"
   },
   {
     "day": 92,
@@ -1569,7 +1598,8 @@
     ],
     "apply": "Antes de rebater o colega no calor da discussão, calcule o custo dessa briga para o projeto.",
     "hook": "Toda briga tem um custo para o projeto.",
-    "hook2": "Calcule antes de rebater."
+    "hook2": "Calcule antes de rebater.",
+    "pergunta": "Qual foi a última discussão com um colega que custou ao projeto mais do que o motivo original valia?"
   },
   {
     "day": 93,
@@ -1587,7 +1617,8 @@
     ],
     "apply": "Quando um colega errar, lembre dos seus erros e corrija com a gentileza que gostaria de receber.",
     "hook": "O erro do colega lembra algum erro seu.",
-    "hook2": "Corrija com a mesma gentileza."
+    "hook2": "Corrija com a mesma gentileza.",
+    "pergunta": "Que erro seu parecido com o de um colega você lembra, e como corrigiria o dele com gentileza?"
   },
   {
     "day": 94,
@@ -1605,7 +1636,8 @@
     ],
     "apply": "Antes de rotular alguém de preguiçoso, pergunte o motivo do atraso. Fatos antes de julgamentos.",
     "hook": "Atraso não é sinônimo de preguiça.",
-    "hook2": "Pergunte o motivo antes."
+    "hook2": "Pergunte o motivo antes.",
+    "pergunta": "Que rótulo você deu a alguém da equipe, como preguiçoso, e qual fato observável sustenta ou derruba isso?"
   },
   {
     "day": 95,
@@ -1623,7 +1655,8 @@
     ],
     "apply": "Se um colega agir mal com você, responda ao fato, mantenha distância e registre, sem revanche.",
     "hook": "Agiram mal com você no trabalho.",
-    "hook2": "Responda ao fato, sem revanche."
+    "hook2": "Responda ao fato, sem revanche.",
+    "pergunta": "Que atitude de um colega te prejudicou, e como seria responder só ao fato, com registro e sem revanche?"
   },
   {
     "day": 96,
@@ -1641,7 +1674,8 @@
     ],
     "apply": "Liste o que teme na reunião de resultados e o que de fato pode acontecer. O pior raramente chega.",
     "hook": "O que você teme na reunião de resultados?",
-    "hook2": "O pior raramente chega."
+    "hook2": "O pior raramente chega.",
+    "pergunta": "Qual é o pior cenário que você teme na reunião de resultados, e o que realmente pode acontecer?"
   },
   {
     "day": 97,
@@ -1659,7 +1693,8 @@
     ],
     "apply": "Separe o que depende de você no projeto, como entrega e qualidade, do que depende só do cliente.",
     "hook": "Nem tudo no projeto depende de você.",
-    "hook2": "Separe o que é seu do resto."
+    "hook2": "Separe o que é seu do resto.",
+    "pergunta": "No seu projeto atual, o que depende só de você e o que depende do cliente, e onde gasta mais energia?"
   },
   {
     "day": 98,
@@ -1677,7 +1712,8 @@
     ],
     "apply": "Em semana de pressão, mantenha o ritmo e o tom. Prazo apertado não é motivo para perder a firmeza.",
     "hook": "Prazo apertado não pede tom alterado.",
-    "hook2": "Mantenha o ritmo e a firmeza."
+    "hook2": "Mantenha o ritmo e a firmeza.",
+    "pergunta": "Em semana de pressão, que mudança no seu tom ou ritmo a equipe percebe primeiro, e como evitá-la?"
   },
   {
     "day": 99,
@@ -1697,7 +1733,8 @@
     "original": "Desines timere, si sperare desieris.",
     "ref": "Cartas a Lucílio, 5.7",
     "hook": "Você fez a proposta. A resposta não é sua.",
-    "hook2": "Entregue o melhor e siga."
+    "hook2": "Entregue o melhor e siga.",
+    "pergunta": "Que proposta sua aguarda resposta do cliente, e o que você pode avançar hoje sem ficar esperando por ela?"
   },
   {
     "day": 100,
@@ -1715,7 +1752,8 @@
     ],
     "apply": "Vontade de comprar a ferramenta da moda? Observe e espere: muitas vezes o que resolve já existe.",
     "hook": "A ferramenta da moda parece urgente.",
-    "hook2": "Espere. A vontade passa."
+    "hook2": "Espere. A vontade passa.",
+    "pergunta": "Que ferramenta nova você quer comprar agora, e o que já existe na empresa que resolveria o mesmo problema?"
   },
   {
     "day": 101,
@@ -1733,7 +1771,8 @@
     ],
     "apply": "Escolha as três tarefas que movem o projeto e adie o resto, avisando a equipe do que ficou para depois.",
     "hook": "Três tarefas movem o projeto.",
-    "hook2": "O resto pode esperar, sem culpa."
+    "hook2": "O resto pode esperar, sem culpa.",
+    "pergunta": "Quais três tarefas realmente movem seu projeto esta semana, e o que você vai avisar que ficou para depois?"
   },
   {
     "day": 102,
@@ -1750,8 +1789,9 @@
       "#365diasestoicos"
     ],
     "apply": "Sinta o aperto no maxilar quando o chefe criticar. Pare ali, respire e só depois fale.",
-    "hook": "A raiva avisa antes: o maxilar aperta.",
-    "hook2": "Pare ali, antes da primeira frase."
+    "hook": "O chefe critica e o maxilar aperta.",
+    "hook2": "Pare ali, antes da primeira frase.",
+    "pergunta": "Em que momento com a chefia o seu corpo avisa a irritação, e o que você faz entre o aviso e a primeira frase?"
   },
   {
     "day": 103,
@@ -1769,7 +1809,8 @@
     ],
     "apply": "Atrito com cliente, prazo e fornecedor faz parte do ofício. Poupe energia para o problema que importa.",
     "hook": "Atrito com cliente faz parte do ofício.",
-    "hook2": "Poupe energia para o que importa."
+    "hook2": "Poupe energia para o que importa.",
+    "pergunta": "Que atrito com cliente, prazo ou fornecedor consome sua energia sem merecer, e qual merece de fato?"
   },
   {
     "day": 104,
@@ -1787,7 +1828,8 @@
     ],
     "apply": "Reconheça em voz alta uma qualidade de um colega na próxima reunião. Quem é reconhecido rende mais.",
     "hook": "Há uma qualidade no colega que você não citou.",
-    "hook2": "Diga na próxima reunião."
+    "hook2": "Diga na próxima reunião.",
+    "pergunta": "Que qualidade de um colega você nunca disse em voz alta, e em qual reunião seria natural dizer?"
   },
   {
     "day": 105,
@@ -1805,7 +1847,8 @@
     ],
     "apply": "Elogie com sinceridade o colega promovido e volte ao seu plano. Comparar não entrega projeto.",
     "hook": "O colega foi promovido e você, não.",
-    "hook2": "Elogie e volte ao seu plano."
+    "hook2": "Elogie e volte ao seu plano.",
+    "pergunta": "Como você reagiu à última promoção de um colega, e que ponto do seu próprio plano merece atenção agora?"
   },
   {
     "day": 106,
@@ -1823,7 +1866,8 @@
     ],
     "apply": "Cliente reclamou? Em vez de rebater, procure o ponto que dá para resolver hoje e comece por ele.",
     "hook": "O cliente reclamou e a vontade é rebater.",
-    "hook2": "Ache o ponto que dá para resolver."
+    "hook2": "Ache o ponto que dá para resolver.",
+    "pergunta": "Qual reclamação de cliente você rebateu em vez de resolver, e que ponto dela dava para resolver no mesmo dia?"
   },
   {
     "day": 107,
@@ -1841,7 +1885,8 @@
     ],
     "apply": "Chegou um e-mail seco do chefe? É só uma impressão. Releia os fatos antes de responder.",
     "hook": "E-mail seco do chefe é só uma impressão.",
-    "hook2": "Releia os fatos e responda."
+    "hook2": "Releia os fatos e responda.",
+    "pergunta": "Que mensagem do chefe você leu como ataque, e o que sobra dela quando separa os fatos da impressão?"
   },
   {
     "day": 108,
@@ -1859,7 +1904,8 @@
     ],
     "apply": "Trocar de equipe ou de empresa não corrige o hábito que vai com você. Ajuste o seu primeiro.",
     "hook": "Trocar de empresa não troca os seus hábitos.",
-    "hook2": "Eles vão com você."
+    "hook2": "Eles vão com você.",
+    "pergunta": "Qual hábito seu atrapalharia em qualquer equipe ou empresa, e que primeiro ajuste você faria nele?"
   },
   {
     "day": 109,
@@ -1877,7 +1923,8 @@
     ],
     "apply": "Antes de aceitar o atalho na obra ou a compra que estoura o orçamento, espere dez minutos.",
     "hook": "Dez minutos antes de aceitar o atalho.",
-    "hook2": "Impulso pode esperar."
+    "hook2": "Impulso pode esperar.",
+    "pergunta": "Que atalho na obra ou compra fora do orçamento você quase aceitou, e o que decidiria após dez minutos?"
   },
   {
     "day": 110,
@@ -1895,7 +1942,8 @@
     ],
     "apply": "O colega errou o lançamento? Pergunte o que faltou saber e corrija junto, sem humilhar.",
     "hook": "O que o colega que errou não estava vendo?",
-    "hook2": "Corrija junto, sem humilhar."
+    "hook2": "Corrija junto, sem humilhar.",
+    "pergunta": "No último lançamento errado de um colega, o que faltava ele saber, e como corrigiria junto sem humilhar?"
   },
   {
     "day": 111,
@@ -1912,8 +1960,9 @@
       "#seneca"
     ],
     "apply": "Mensagem que irrita não se responde na hora. Espere vinte minutos e escreva só os fatos.",
-    "hook": "Você não precisa responder agora.",
-    "hook2": "Vinte minutos, depois só os fatos."
+    "hook": "Chegou uma mensagem que irrita no trabalho.",
+    "hook2": "Espere vinte minutos, só os fatos.",
+    "pergunta": "Qual mensagem de hoje merece resposta só depois de vinte minutos, e o que escreveria usando apenas fatos?"
   },
   {
     "day": 112,
@@ -1931,7 +1980,8 @@
     ],
     "apply": "Fornecedor atrasou? Pergunte o que ele entendeu do combinado antes de cobrar. Pode ser alinhamento.",
     "hook": "Fornecedor atrasou. Pergunte antes de cobrar.",
-    "hook2": "Pode ser falta de alinhamento."
+    "hook2": "Pode ser falta de alinhamento.",
+    "pergunta": "Que atraso de fornecedor pode ser falha de alinhamento sua, e que pergunta você faria antes de cobrar?"
   },
   {
     "day": 113,
@@ -1949,7 +1999,8 @@
     ],
     "apply": "A ansiedade com o prazo vem do que você pensa dele. Liste só o que precisa ser entregue hoje.",
     "hook": "A ansiedade não vem do prazo.",
-    "hook2": "Vem do que você pensa dele."
+    "hook2": "Vem do que você pensa dele.",
+    "pergunta": "Que opinião sua sobre o prazo atual alimenta a ansiedade, e o que precisa mesmo ser entregue hoje?"
   },
   {
     "day": 114,
@@ -1966,8 +2017,9 @@
       "#seneca"
     ],
     "apply": "Faça dez minutos de pausa a cada duas horas de foco. Equipe descansada erra menos.",
-    "hook": "Pausa não é preguiça. É manutenção.",
-    "hook2": "Dez minutos a cada duas horas."
+    "hook": "Horas seguidas sem levantar da mesa.",
+    "hook2": "Dez minutos a cada duas horas.",
+    "pergunta": "Em que hora do seu dia a qualidade do trabalho cai por falta de pausa, e quando você pode parar?"
   },
   {
     "day": 115,
@@ -1985,7 +2037,8 @@
     ],
     "apply": "Peça a um colega que aponte o que você ainda não domina na função. Ponto cego visto vira ganho.",
     "hook": "Peça a um colega que aponte seu ponto cego.",
-    "hook2": "Ponto cego visto vira ganho."
+    "hook2": "Ponto cego visto vira ganho.",
+    "pergunta": "Que ponto cego na sua função um colega poderia apontar, e a quem você pediria esse retorno com confiança?"
   },
   {
     "day": 116,
@@ -2003,7 +2056,8 @@
     ],
     "apply": "Decisão grande não sai no calor da reunião. Peça um dia, analise os dados e sustente o que decidir.",
     "hook": "Decisão grande não sai no calor da reunião.",
-    "hook2": "Peça um dia. Depois, sustente."
+    "hook2": "Peça um dia. Depois, sustente.",
+    "pergunta": "Que decisão grande você tomou no calor de uma reunião, e que dado a mais teria mudado a escolha?"
   },
   {
     "day": 117,
@@ -2021,7 +2075,8 @@
     ],
     "apply": "Comemore a entrega concluída com a equipe, com um café e um obrigado. Alegria séria vem do dever feito.",
     "hook": "Entrega concluída merece um café com a equipe.",
-    "hook2": "E um obrigado."
+    "hook2": "E um obrigado.",
+    "pergunta": "Qual entrega recente da equipe passou sem comemoração, e que gesto simples você pode fazer hoje por ela?"
   },
   {
     "day": 118,
@@ -2039,7 +2094,8 @@
     ],
     "apply": "Vai propor um método novo e teme a zombaria? Proponha mesmo assim, com dados e calma.",
     "hook": "Medo de zombarem do seu método novo?",
-    "hook2": "Proponha, com dados e calma."
+    "hook2": "Proponha, com dados e calma.",
+    "pergunta": "Que método novo você deixa de propor por medo de zombaria, e que dado ou teste sustentaria a proposta?"
   },
   {
     "day": 119,
@@ -2057,7 +2113,8 @@
     ],
     "apply": "Antes de pedir opinião a todos, escreva a sua própria solução. Depois compare com as dos outros.",
     "hook": "Escreva a sua solução antes de pedir opinião.",
-    "hook2": "Depois compare com as outras."
+    "hook2": "Depois compare com as outras.",
+    "pergunta": "Qual problema do trabalho você levaria a todos pedindo opinião, e qual é a sua solução escrita antes disso?"
   },
   {
     "day": 120,
@@ -2075,7 +2132,8 @@
     ],
     "apply": "Não compre o equipamento caro só para impressionar. Pergunte o que a obra realmente precisa.",
     "hook": "Comprar para impressionar custa caro.",
-    "hook2": "Veja o que a obra precisa."
+    "hook2": "Veja o que a obra precisa.",
+    "pergunta": "Que compra ou equipamento do trabalho serve mais à imagem do que à obra, e o que ela realmente precisa?"
   },
   {
     "day": 121,
@@ -2093,7 +2151,8 @@
     ],
     "apply": "O chefe te irritou? Ache o julgamento seu por trás disso. Muitas vezes o fato é só um pedido.",
     "hook": "Nem sempre foi o chefe que irritou você.",
-    "hook2": "Às vezes foi o seu julgamento."
+    "hook2": "Às vezes foi o seu julgamento.",
+    "pergunta": "Que pedido do chefe te irritou, e qual julgamento seu pesou mais do que o fato em si?"
   },
   {
     "day": 122,
@@ -2111,7 +2170,8 @@
     ],
     "apply": "Em dia de pressão máxima, faça o que o problema exige e corte o drama. Voz baixa resolve mais.",
     "hook": "Em dia de pressão máxima, corte o drama.",
-    "hook2": "Voz baixa resolve mais."
+    "hook2": "Voz baixa resolve mais.",
+    "pergunta": "Qual foi a última situação de pressão em que você aumentou o drama, e o que o problema de fato exigia?"
   },
   {
     "day": 123,
@@ -2129,7 +2189,8 @@
     ],
     "apply": "Bloqueie vinte minutos na agenda, sem celular nem pedidos, para decidir as três prioridades do dia.",
     "hook": "Você passa o dia atendendo pedidos.",
-    "hook2": "Reserve vinte minutos só seus."
+    "hook2": "Reserve vinte minutos só seus.",
+    "pergunta": "Quais três prioridades você definiria em vinte minutos sem celular, e que pedidos ficariam de fora hoje?"
   },
   {
     "day": 124,
@@ -2146,8 +2207,9 @@
       "#epicteto"
     ],
     "apply": "Defina que profissional quer ser e dê hoje o passo que ele daria, como entregar o relatório em dia.",
-    "hook": "Que profissional você quer ser?",
-    "hook2": "Dê hoje o passo que ele daria."
+    "hook": "O relatório em dia começa hoje.",
+    "hook2": "Dê o passo de quem você quer ser.",
+    "pergunta": "Que profissional você quer ser aos olhos da equipe, e que passo pequeno dele aparece na entrega de hoje?"
   },
   {
     "day": 125,
@@ -2165,7 +2227,8 @@
     ],
     "apply": "Faça de manhã a tarefa que você vem empurrando, como a ligação difícil ou o relatório chato.",
     "hook": "Faça a ligação difícil antes do meio-dia.",
-    "hook2": "Empurrar só gasta energia."
+    "hook2": "Empurrar só gasta energia.",
+    "pergunta": "Qual ligação ou relatório você empurra todo dia, e o que acontece se for feito antes do meio-dia?"
   },
   {
     "day": 126,
@@ -2183,7 +2246,8 @@
     ],
     "apply": "Aquele cliente exigente é seu treino. Atenda com paciência e precisão e saia mais preparado.",
     "hook": "O cliente difícil não é seu castigo.",
-    "hook2": "É o seu treino."
+    "hook2": "É o seu treino.",
+    "pergunta": "O que o cliente mais difícil que você atende já te ensinou, e como usaria isso com os próximos?"
   },
   {
     "day": 127,
@@ -2200,8 +2264,9 @@
       "#epicteto"
     ],
     "apply": "Chegue no horário e entregue o relatório pontual todos os dias. Reputação é feita de repetição.",
-    "hook": "Reputação não se constrói num grande dia.",
-    "hook2": "Ela se faz na repetição."
+    "hook": "Relatório pontual hoje, amanhã e depois.",
+    "hook2": "Reputação se faz na repetição.",
+    "pergunta": "Qual hábito pequeno, como pontualidade na entrega, sustenta sua reputação no trabalho, e onde ele falha?"
   },
   {
     "day": 128,
@@ -2218,8 +2283,9 @@
       "#365diasestoicos"
     ],
     "apply": "Crítica injusta no trabalho? Aproveite o que for útil, ignore o resto e entregue o combinado.",
-    "hook": "Fazer o certo nem sempre rende aplauso.",
-    "hook2": "O combinado segue de pé."
+    "hook": "Uma crítica injusta chegou no meio do projeto.",
+    "hook2": "Aproveite o útil e entregue.",
+    "pergunta": "Que crítica injusta você recebeu recentemente, e o que nela era útil antes de seguir com o combinado?"
   },
   {
     "day": 129,
@@ -2237,7 +2303,8 @@
     ],
     "apply": "Aquele e-mail que fica para amanhã? Responda agora, em quinze minutos, e tire o peso das costas.",
     "hook": "Aquele e-mail não precisa do amanhã.",
-    "hook2": "Precisa de quinze minutos."
+    "hook2": "Precisa de quinze minutos.",
+    "pergunta": "Qual resposta adiada pesa na sua semana, e o que cabe resolver nos próximos quinze minutos?"
   },
   {
     "day": 130,
@@ -2255,7 +2322,8 @@
     ],
     "apply": "Projeto lento não acelera com cobrança diária. Mantenha o ritmo certo e deixe a obra amadurecer.",
     "hook": "Cobrar todo dia não acelera o projeto.",
-    "hook2": "Dê tempo ao fruto."
+    "hook2": "Dê tempo ao fruto.",
+    "pergunta": "Qual projeto lento você cobra todo dia, e que ritmo fixo de acompanhamento seria mais eficaz?"
   },
   {
     "day": 131,
@@ -2272,8 +2340,9 @@
       "#365diasestoicos"
     ],
     "apply": "Aquela proposta parada há semanas? Abra o arquivo e escreva o primeiro parágrafo agora.",
-    "hook": "Adiar parece de graça.",
-    "hook2": "A conta vem em tempo e clareza."
+    "hook": "A proposta está parada há semanas.",
+    "hook2": "Escreva o primeiro parágrafo hoje.",
+    "pergunta": "Qual proposta ou documento parado há semanas você abriria agora, e o que impede o primeiro parágrafo?"
   },
   {
     "day": 132,
@@ -2290,8 +2359,9 @@
       "#365diasestoicos"
     ],
     "apply": "Comece a tarefa que você evita pelos dez primeiros minutos. Depois do começo, o medo diminui.",
-    "hook": "O medo de começar dura dez minutos.",
-    "hook2": "Comece e veja ele diminuir."
+    "hook": "Aquele relatório que você evita começar.",
+    "hook2": "Dez minutos já desmontam o medo.",
+    "pergunta": "Que tarefa você evita porque parece grande, e o que cabe nos primeiros dez minutos dela?"
   },
   {
     "day": 133,
@@ -2309,7 +2379,8 @@
     ],
     "apply": "Obra atrasada ou cliente bravo? Pergunte o que isso ensina sobre planejamento antes de reclamar.",
     "hook": "Obra atrasada, cliente bravo.",
-    "hook2": "O que isso está te ensinando?"
+    "hook2": "O que isso está te ensinando?",
+    "pergunta": "No último atraso de obra ou cliente bravo, o que isso revelou de falha no seu planejamento?"
   },
   {
     "day": 134,
@@ -2329,7 +2400,8 @@
     "original": "Νόσος σώματός ἐστιν ἐμπόδιον, προαιρέσεως δὲ οὔ.",
     "ref": "Manual, 9",
     "hook": "O imprevisto travou uma frente.",
-    "hook2": "Alguma decisão ainda é sua."
+    "hook2": "Alguma decisão ainda é sua.",
+    "pergunta": "Qual frente do seu trabalho está travada por um imprevisto, e que decisão ainda está nas suas mãos?"
   },
   {
     "day": 135,
@@ -2347,7 +2419,8 @@
     ],
     "apply": "Não troque de ferramenta ou de método a cada semana. Mantenha o processo até ele dar resultado.",
     "hook": "Trocar de método toda semana.",
-    "hook2": "Um jeito elegante de não avançar."
+    "hook2": "Um jeito elegante de não avançar.",
+    "pergunta": "Que método ou ferramenta você trocou antes de dar tempo de funcionar, e que critério usaria para avaliar?"
   },
   {
     "day": 136,
@@ -2365,7 +2438,8 @@
     ],
     "apply": "Diante de um problema herdado, pergunte: qual é a melhor jogada possível agora?",
     "hook": "Você não escolheu o problema herdado.",
-    "hook2": "Escolhe a melhor jogada agora."
+    "hook2": "Escolhe a melhor jogada agora.",
+    "pergunta": "Que problema herdado está na sua mesa, e qual é a melhor jogada possível com o que você tem agora?"
   },
   {
     "day": 137,
@@ -2383,7 +2457,8 @@
     ],
     "apply": "Ocupado não é resposta. Retorne hoje o colega ou o cliente que você vem deixando esperando.",
     "hook": "Estou ocupado não é resposta.",
-    "hook2": "Alguém espera o seu retorno."
+    "hook2": "Alguém espera o seu retorno.",
+    "pergunta": "Quem espera o seu retorno há dias, colega ou cliente, e o que você diria na primeira mensagem?"
   },
   {
     "day": 138,
@@ -2401,7 +2476,8 @@
     ],
     "apply": "No fim do expediente, anote o que acertou e o que faria diferente. Cinco minutos já bastam.",
     "hook": "Cinco minutos no fim do expediente.",
-    "hook2": "O que você faria diferente?"
+    "hook2": "O que você faria diferente?",
+    "pergunta": "Se anotasse hoje o que acertou e o que faria diferente no expediente, qual ponto já viria à mente?"
   },
   {
     "day": 139,
@@ -2418,8 +2494,9 @@
       "#365diasestoicos"
     ],
     "apply": "Antes de mandar aquela resposta no impulso, releia e pergunte se ela ajuda ou só fere.",
-    "hook": "Antes de enviar a resposta no impulso.",
-    "hook2": "Releia e veja se ela ajuda."
+    "hook": "Aquele e-mail tenso pede resposta agora.",
+    "hook2": "Releia antes de enviar.",
+    "pergunta": "Qual foi a última resposta enviada no calor do momento que você escreveria diferente depois de uma hora?"
   },
   {
     "day": 140,
@@ -2437,7 +2514,8 @@
     ],
     "apply": "Sem vontade, a reunião chata e o relatório continuam lá. Faça primeiro e a disposição vem depois.",
     "hook": "A vontade de trabalhar não veio hoje.",
-    "hook2": "Faça primeiro. Ela vem depois."
+    "hook2": "Faça primeiro. Ela vem depois.",
+    "pergunta": "Que tarefa você empurra por falta de vontade e qual é o primeiro passo de dez minutos para começá-la hoje?"
   },
   {
     "day": 141,
@@ -2455,7 +2533,8 @@
     ],
     "apply": "O comentário do chefe doeu? Reescreva em uma frase só com os fatos, sem adjetivos.",
     "hook": "O comentário do chefe doeu.",
-    "hook2": "Reescreva só com os fatos."
+    "hook2": "Reescreva só com os fatos.",
+    "pergunta": "Que frase sobre o último comentário do seu chefe você consegue reescrever só com fatos, sem adjetivo nenhum?"
   },
   {
     "day": 142,
@@ -2472,8 +2551,9 @@
       "#365diasestoicos"
     ],
     "apply": "Não dependa de elogio para se sentir bem. Mire no que você controla: qualidade e prazo da entrega.",
-    "hook": "Esperar elogio para ficar bem.",
-    "hook2": "Um desejo que não depende de você."
+    "hook": "Você entregou bem e ninguém comentou.",
+    "hook2": "Mire na qualidade e no prazo.",
+    "pergunta": "Que resultado do seu trabalho depende só de você e poderia ser medido esta semana sem esperar elogio?"
   },
   {
     "day": 143,
@@ -2491,7 +2571,8 @@
     ],
     "apply": "Corte o pequeno atalho desonesto, como arredondar um número a seu favor. Hábito limpo nasce no pensamento.",
     "hook": "Arredondar o número a seu favor.",
-    "hook2": "O atalho começa no pensamento."
+    "hook2": "O atalho começa no pensamento.",
+    "pergunta": "Em que número, relatório ou medição você já foi tentado a arredondar a seu favor, e o que fez?"
   },
   {
     "day": 144,
@@ -2508,8 +2589,9 @@
       "#365diasestoicos"
     ],
     "apply": "Cumpra o compromisso que você largaria no desconforto, como a reunião semanal ou o relatório diário.",
-    "hook": "Compromisso que só vale no conforto.",
-    "hook2": "Ainda não é compromisso."
+    "hook": "Dá vontade de pular a reunião semanal.",
+    "hook2": "Compromisso vale no desconforto.",
+    "pergunta": "Qual compromisso do seu trabalho você cumpre só quando está confortável, e o que muda se cumprir sempre?"
   },
   {
     "day": 145,
@@ -2527,7 +2609,8 @@
     ],
     "apply": "Em vez de citar o curso que fez, aplique uma ideia no problema da obra e mostre o resultado.",
     "hook": "Ninguém precisa saber do curso que você fez.",
-    "hook2": "Mostre o resultado na obra."
+    "hook2": "Mostre o resultado na obra.",
+    "pergunta": "Que ideia de um curso ou livro você poderia testar este mês em um problema real da sua equipe ou obra?"
   },
   {
     "day": 146,
@@ -2545,7 +2628,8 @@
     ],
     "apply": "Travado há horas? Chame alguém mais experiente. O prazo agradece e a equipe aprende junto.",
     "hook": "Travado há horas no mesmo ponto?",
-    "hook2": "Peça ajuda. O prazo agradece."
+    "hook2": "Peça ajuda. O prazo agradece.",
+    "pergunta": "Em que ponto você está travado há mais tempo do que deveria, e quem poderia destravar isso hoje?"
   },
   {
     "day": 147,
@@ -2563,7 +2647,8 @@
     ],
     "apply": "Cliente gritou? Respire, ouça até o fim e responda ao conteúdo, não ao tom.",
     "hook": "O cliente levantou a voz.",
-    "hook2": "Responda ao conteúdo, não ao tom."
+    "hook2": "Responda ao conteúdo, não ao tom.",
+    "pergunta": "Na última vez que um cliente subiu o tom, o que ele realmente pedia por trás da irritação?"
   },
   {
     "day": 148,
@@ -2581,7 +2666,8 @@
     ],
     "apply": "Conte quantos dias seguidos você passa sem perder a calma em reunião. Proteja a sequência.",
     "hook": "Conte os dias sem perder a calma em reunião.",
-    "hook2": "Proteja a sequência."
+    "hook2": "Proteja a sequência.",
+    "pergunta": "Em que tipo de reunião você mais perde a calma, e que sinal avisa você um minuto antes?"
   },
   {
     "day": 149,
@@ -2599,7 +2685,8 @@
     ],
     "apply": "Aquela meta que parece grande demais? Procure quem já fez algo parecido e peça o caminho.",
     "hook": "A meta parece grande demais.",
-    "hook2": "Alguém já fez. Peça o caminho."
+    "hook2": "Alguém já fez. Peça o caminho.",
+    "pergunta": "Qual meta do seu setor parece grande demais, e quem já entregou algo parecido que você poderia procurar?"
   },
   {
     "day": 150,
@@ -2616,8 +2703,9 @@
       "#365diasestoicos"
     ],
     "apply": "Use o imprevisto de hoje para praticar o que diz saber: calma, método e comunicação clara.",
-    "hook": "Você diz que tem calma e método.",
-    "hook2": "O imprevisto de hoje é a prova."
+    "hook": "O cronograma estourou hoje.",
+    "hook2": "Mostre o método que você prega.",
+    "pergunta": "Que parte do seu método de trabalho some quando o cronograma aperta, e o que você faria para mantê-la?"
   },
   {
     "day": 151,
@@ -2637,7 +2725,8 @@
     "original": "Ἀφυΐας σημεῖον τὸ ἐνδιατρίβειν τοῖς περὶ τὸ σῶμα",
     "ref": "Manual, 41",
     "hook": "Sua carreira também precisa de treino.",
-    "hook2": "Reserve uma hora por semana."
+    "hook2": "Reserve uma hora por semana.",
+    "pergunta": "Que assunto da sua profissão você deixou de estudar por falta de tempo, e onde caberia uma hora semanal?"
   },
   {
     "day": 152,
@@ -2655,7 +2744,8 @@
     ],
     "apply": "Ignore a fofoca sobre o colega. Defina a sua entrega do dia e vá reto até ela.",
     "hook": "A fofoca sobre o colega não é sua entrega.",
-    "hook2": "Vá reto até a sua."
+    "hook2": "Vá reto até a sua.",
+    "pergunta": "Qual é a sua entrega mais importante de hoje e o que da conversa dos corredores está roubando seu foco?"
   },
   {
     "day": 153,
@@ -2673,7 +2763,8 @@
     ],
     "apply": "Trate com respeito o servente, o estagiário e o fornecedor. Quem não rende hoje também é gente.",
     "hook": "O servente, o estagiário, o fornecedor.",
-    "hook2": "Todos merecem o seu respeito."
+    "hook2": "Todos merecem o seu respeito.",
+    "pergunta": "Quem na sua obra ou escritório costuma ser tratado como detalhe, e o que você faria diferente com essa pessoa?"
   },
   {
     "day": 154,
@@ -2690,8 +2781,9 @@
       "#epicteto"
     ],
     "apply": "Recebeu uma crítica? Agradeça, veja se há algo a corrigir e siga. Não gaste energia se defendendo.",
-    "hook": "Defender-se de toda crítica cansa.",
-    "hook2": "Veja o que corrigir e siga."
+    "hook": "O gerente apontou uma falha sua.",
+    "hook2": "Veja o que corrigir e siga.",
+    "pergunta": "Qual foi a última crítica ao seu trabalho que você recebeu na defensiva, e o que ela tinha de verdade?"
   },
   {
     "day": 155,
@@ -2709,7 +2801,8 @@
     ],
     "apply": "Ajude alguém de outro setor sem que ele peça. Quem trabalha junto é do mesmo time.",
     "hook": "O colega de outro setor também é do time.",
-    "hook2": "Ajude antes que ele peça."
+    "hook2": "Ajude antes que ele peça.",
+    "pergunta": "Que colega de outro setor enfrenta hoje um problema que você poderia aliviar sem que ele precise pedir?"
   },
   {
     "day": 156,
@@ -2727,7 +2820,8 @@
     ],
     "apply": "Agradeça por escrito ao colega que ajudou você num prazo apertado. Reconhecer fortalece o time.",
     "hook": "Alguém salvou o seu prazo apertado.",
-    "hook2": "Agradeça por escrito hoje."
+    "hook2": "Agradeça por escrito hoje.",
+    "pergunta": "Quem do seu time segurou um prazo para você e ainda não recebeu um agradecimento claro e por escrito?"
   },
   {
     "day": 157,
@@ -2745,7 +2839,8 @@
     ],
     "apply": "Chefe ou colega difícil? Cumpra a sua parte com qualidade e deixe a atitude dele com ele.",
     "hook": "A atitude do chefe difícil é dele.",
-    "hook2": "A qualidade da sua parte é sua."
+    "hook2": "A qualidade da sua parte é sua.",
+    "pergunta": "Qual parte do seu trabalho com um chefe ou colega difícil depende só de você, e como a cumpriria hoje?"
   },
   {
     "day": 158,
@@ -2763,7 +2858,8 @@
     ],
     "apply": "Siga o procedimento de segurança e o protocolo da obra mesmo sem fiscal por perto.",
     "hook": "Sem fiscal por perto, a regra é a mesma.",
-    "hook2": "Siga o protocolo da obra."
+    "hook2": "Siga o protocolo da obra.",
+    "pergunta": "Que norma ou protocolo você já pulou quando ninguém estava olhando, e o que faria para não repetir?"
   },
   {
     "day": 159,
@@ -2781,7 +2877,8 @@
     ],
     "apply": "Pergunte ao colega sobrecarregado o que você pode assumir por ele hoje. Time forte divide peso.",
     "hook": "Seu colega está sobrecarregado.",
-    "hook2": "O que você pode assumir hoje?"
+    "hook2": "O que você pode assumir hoje?",
+    "pergunta": "Quem do seu time está carregando mais do que aguenta, e que tarefa concreta você assumiria no lugar dele?"
   },
   {
     "day": 160,
@@ -2799,7 +2896,8 @@
     ],
     "apply": "O subordinado errou? Explique o certo com paciência. Provavelmente ele não enxergava o problema.",
     "hook": "Quem errou talvez não visse o problema.",
-    "hook2": "Explique com paciência."
+    "hook2": "Explique com paciência.",
+    "pergunta": "Que erro recente de alguém da sua equipe pode ter vindo de falta de informação sua, e como você explicaria?"
   },
   {
     "day": 161,
@@ -2817,7 +2915,8 @@
     ],
     "apply": "Antes de apontar o atraso do outro, veja onde você também atrasou algo no projeto.",
     "hook": "Antes de apontar o atraso do outro.",
-    "hook2": "Veja onde você também atrasou."
+    "hook2": "Veja onde você também atrasou.",
+    "pergunta": "Em que atraso do seu projeto você também teve parte, antes de cobrar o prazo de outra pessoa?"
   },
   {
     "day": 162,
@@ -2835,7 +2934,8 @@
     ],
     "apply": "Lembre de um erro seu parecido antes de cobrar aquele colega. Cobrança com humildade é ouvida.",
     "hook": "Cobrança com humildade é ouvida.",
-    "hook2": "Lembre de um erro seu parecido."
+    "hook2": "Lembre de um erro seu parecido.",
+    "pergunta": "Que erro seu, parecido com o de um colega, você admitiria na próxima cobrança para abrir a conversa?"
   },
   {
     "day": 163,
@@ -2853,7 +2953,8 @@
     ],
     "apply": "Prefira parcerias com quem partilha o seu padrão de qualidade, não só com quem é conveniente.",
     "hook": "Nem toda parceria conveniente é boa.",
-    "hook2": "Escolha pelo padrão de qualidade."
+    "hook2": "Escolha pelo padrão de qualidade.",
+    "pergunta": "Com que parceiro ou fornecedor você trabalha só por conveniência, sem dividir o seu padrão de qualidade?"
   },
   {
     "day": 164,
@@ -2870,8 +2971,9 @@
       "#marcoaurelio"
     ],
     "apply": "Antes da próxima decisão, escreva o que você pensa. Só depois ouça o que os outros acham.",
-    "hook": "Escreva primeiro o que você pensa.",
-    "hook2": "Só depois ouça os outros."
+    "hook": "Decisão difícil e todos opinando.",
+    "hook2": "Escreva a sua antes de ouvir.",
+    "pergunta": "Qual decisão desta semana você tomou olhando para a opinião dos outros antes de formar a sua?"
   },
   {
     "day": 165,
@@ -2889,7 +2991,8 @@
     ],
     "apply": "Decida e registre só o que você poderia mostrar ao cliente e à equipe sem constrangimento.",
     "hook": "Daria para mostrar essa decisão ao cliente?",
-    "hook2": "Se não, repense."
+    "hook2": "Se não, repense.",
+    "pergunta": "Qual decisão recente do seu trabalho você teria constrangimento de explicar abertamente ao cliente?"
   },
   {
     "day": 166,
@@ -2909,7 +3012,8 @@
     "original": "Ἐάν ποτέ σοι γένηται ἔξω στραφῆναι πρὸς τὸ βούλεσθαι ἀρέσαι τινί, ἴσθι ὅτι ἀπώλεσας τὴν ἔνστασιν.",
     "ref": "Manual, 23",
     "hook": "Concordar com o chefe só para agradar.",
-    "hook2": "É assim que se perde o rumo."
+    "hook2": "É assim que se perde o rumo.",
+    "pergunta": "Em que assunto você concordou com seu chefe em reunião sem concordar de verdade, e o que teria dito?"
   },
   {
     "day": 167,
@@ -2927,7 +3031,8 @@
     ],
     "apply": "Ao distribuir tarefas ou créditos, pergunte se o critério é justo com todos. A equipe sente.",
     "hook": "Dividir tarefas e créditos pede critério.",
-    "hook2": "A equipe sente quando é injusto."
+    "hook2": "A equipe sente quando é injusto.",
+    "pergunta": "Que critério você usa para dividir tarefas e créditos no time, e alguém sairia prejudicado por ele?"
   },
   {
     "day": 168,
@@ -2945,7 +3050,8 @@
     ],
     "apply": "Resolva um problema de um colega sem fazer alarde. Ajuda discreta fortalece a equipe.",
     "hook": "Resolva o problema de um colega.",
-    "hook2": "E não conte para ninguém."
+    "hook2": "E não conte para ninguém.",
+    "pergunta": "Qual problema de um colega você resolveria hoje, discretamente, sem esperar que alguém soubesse?"
   },
   {
     "day": 169,
@@ -2962,8 +3068,9 @@
       "#epicteto"
     ],
     "apply": "Como líder, colega ou profissional, faça hoje o que o seu papel pede, mesmo sem cobrança.",
-    "hook": "Líder, colega, profissional.",
-    "hook2": "Cada papel tem um dever hoje."
+    "hook": "Ninguém cobrou, mas era seu papel.",
+    "hook2": "Faça o que o cargo pede.",
+    "pergunta": "Que parte do seu papel hoje, como líder ou profissional, você tem deixado esperando alguém cobrar?"
   },
   {
     "day": 170,
@@ -2981,7 +3088,8 @@
     ],
     "apply": "Responda ao cliente ríspido com gentileza sincera, sem ironia. Veja o tom dele baixar.",
     "hook": "O cliente foi ríspido.",
-    "hook2": "Responda com gentileza sincera."
+    "hook2": "Responda com gentileza sincera.",
+    "pergunta": "Qual seria a sua resposta ao cliente mais ríspido da semana se você tirasse toda a ironia do texto?"
   },
   {
     "day": 171,
@@ -2999,7 +3107,8 @@
     ],
     "apply": "Ajude um colega e não cobre depois. Se alguém te ajudou, lembre e agradeça.",
     "hook": "Você ajudou um colega.",
-    "hook2": "Agora esqueça a cobrança."
+    "hook2": "Agora esqueça a cobrança.",
+    "pergunta": "Que favor feito a um colega ainda aparece na sua cabeça como uma cobrança pendente?"
   },
   {
     "day": 172,
@@ -3019,7 +3128,8 @@
     "original": "σιωπὴ τὸ πολὺ ἔστω ἢ λαλείσθω τὰ ἀναγκαῖα καὶ δι' ὀλίγων.",
     "ref": "Manual, 33",
     "hook": "Nem toda fala acrescenta à reunião.",
-    "hook2": "Diga só o necessário."
+    "hook2": "Diga só o necessário.",
+    "pergunta": "Na próxima reunião, que fala sua você cortaria por não acrescentar nada à decisão do grupo?"
   },
   {
     "day": 173,
@@ -3037,7 +3147,8 @@
     ],
     "apply": "Colega repete o erro? Ensine o método uma vez, com calma, ou aceite o jeito dele. Reclamar não resolve.",
     "hook": "O colega repete o mesmo erro.",
-    "hook2": "Ensine ou aceite. Reclamar, não."
+    "hook2": "Ensine ou aceite. Reclamar, não.",
+    "pergunta": "Que colega repete o mesmo erro, e o que seria preciso para você ensinar uma vez ou então aceitar?"
   },
   {
     "day": 174,
@@ -3055,7 +3166,8 @@
     ],
     "apply": "Trate o ajudante da obra como gostaria que o diretor o tratasse. Respeito vira lealdade.",
     "hook": "Na obra, o ajudante repara no seu trato.",
-    "hook2": "Trate como quer ser tratado."
+    "hook2": "Trate como quer ser tratado.",
+    "pergunta": "Como o ajudante ou o auxiliar mais novo da sua equipe descreveria o jeito como você o trata no dia a dia?"
   },
   {
     "day": 175,
@@ -3073,7 +3185,8 @@
     ],
     "apply": "Em reunião com cliente, pergunte mais e fale menos de você. Ouvir fecha mais contratos.",
     "hook": "Fale menos de você na reunião com o cliente.",
-    "hook2": "Pergunte mais e escute."
+    "hook2": "Pergunte mais e escute.",
+    "pergunta": "Na próxima reunião com um cliente, que pergunta faria para entender o que ele precisa antes de falar de você?"
   },
   {
     "day": 176,
@@ -3090,8 +3203,9 @@
       "#marcoaurelio"
     ],
     "apply": "Entregue um bom trabalho sem esperar elogio. O resultado bem feito já fala por você.",
-    "hook": "O elogio pode não vir.",
-    "hook2": "O trabalho bem feito já fala."
+    "hook": "Você entregou e o chefe não comentou.",
+    "hook2": "O trabalho bem feito já fala.",
+    "pergunta": "Que entrega recente sua ficou sem reconhecimento, e o que nela você consegue julgar por conta própria?"
   },
   {
     "day": 177,
@@ -3109,7 +3223,8 @@
     ],
     "apply": "Veja quem do time está sobrecarregado e assuma uma tarefa dele hoje. Equipe é arco de apoio.",
     "hook": "Ninguém sustenta um projeto sozinho.",
-    "hook2": "Assuma hoje o peso de alguém."
+    "hook2": "Assuma hoje o peso de alguém.",
+    "pergunta": "Quem sustenta silenciosamente o seu projeto, e que apoio concreto você daria a essa pessoa esta semana?"
   },
   {
     "day": 178,
@@ -3127,7 +3242,8 @@
     ],
     "apply": "Na divisão de tarefas, pegue a mais chata sem anunciar. O time lembra de quem facilita.",
     "hook": "Na divisão, alguém fica com a tarefa chata.",
-    "hook2": "Pegue você, sem anunciar."
+    "hook2": "Pegue você, sem anunciar.",
+    "pergunta": "Na próxima divisão de tarefas, que tarefa ingrata você poderia assumir para facilitar a vida do time?"
   },
   {
     "day": 179,
@@ -3145,7 +3261,8 @@
     ],
     "apply": "Pare de remoer o que o colega disse na reunião e volte à sua entrega de hoje.",
     "hook": "Você ainda remói o que o colega disse.",
-    "hook2": "Sua entrega de hoje espera."
+    "hook2": "Sua entrega de hoje espera.",
+    "pergunta": "Que fala de um colega na reunião ainda ocupa a sua cabeça, e que parte da sua entrega ficou parada por isso?"
   },
   {
     "day": 180,
@@ -3165,7 +3282,8 @@
     "original": "post amicitiam credendum est, ante amicitiam iudicandum.",
     "ref": "Cartas a Lucílio, 3.2",
     "hook": "Delegou, mas confere cada passo?",
-    "hook2": "Isso ainda não é confiar."
+    "hook2": "Isso ainda não é confiar.",
+    "pergunta": "Que tarefa você delegou e continua conferindo passo a passo, e o que precisaria combinar para largá-la?"
   },
   {
     "day": 181,
@@ -3183,7 +3301,8 @@
     ],
     "apply": "Cargo grande ou salário alto não fazem alguém melhor. Julgue o colega pelo que entrega e pelo trato.",
     "hook": "Cargo alto não faz ninguém melhor.",
-    "hook2": "Olhe a entrega e o trato."
+    "hook2": "Olhe a entrega e o trato.",
+    "pergunta": "Como você avaliaria um colega de cargo alto se olhasse só para o que ele entrega e como trata a equipe?"
   },
   {
     "day": 182,
@@ -3201,7 +3320,8 @@
     ],
     "apply": "Dê uma mão ao estagiário perdido, sem esperar nada. Gentileza no trabalho se multiplica.",
     "hook": "O estagiário está perdido.",
-    "hook2": "Dê uma mão sem esperar nada."
+    "hook2": "Dê uma mão sem esperar nada.",
+    "pergunta": "Que pessoa nova ou perdida no seu time precisa de dez minutos seus hoje, e o que você explicaria?"
   },
   {
     "day": 183,
@@ -3218,8 +3338,9 @@
       "#365diasestoicos"
     ],
     "apply": "Carga pesada? Se dá, carregue sem reclamar. Se não dá, divida em etapas e peça apoio.",
-    "hook": "Reclamar não tira peso da carga.",
-    "hook2": "Carregue, divida ou peça apoio."
+    "hook": "A carga de trabalho passou do limite.",
+    "hook2": "Carregue, divida ou peça apoio.",
+    "pergunta": "Que parte da sua carga de trabalho você não aguenta sozinho, e em quais etapas poderia dividi-la?"
   },
   {
     "day": 184,
@@ -3238,8 +3359,9 @@
     "apply": "Separe o problema real do que só existe na sua cabeça e aja apenas sobre o real.",
     "original": "Plus dolet quam necesse est qui ante dolet quam necesse est.",
     "ref": "Cartas a Lucílio, 98.8",
-    "hook": "Parte do problema só existe na sua cabeça.",
-    "hook2": "Aja apenas sobre o real."
+    "hook": "Você já imagina o projeto fracassando.",
+    "hook2": "Aja só sobre o que já ocorreu.",
+    "pergunta": "Qual risco do seu projeto ainda não aconteceu e já consome seu tempo como se tivesse acontecido?"
   },
   {
     "day": 185,
@@ -3257,7 +3379,8 @@
     ],
     "apply": "O imprevisto na obra mostra o líder que você é. Mantenha a calma e decida por passos.",
     "hook": "Liderar em dia calmo é fácil.",
-    "hook2": "O imprevisto mostra quem você é."
+    "hook2": "O imprevisto mostra quem você é.",
+    "pergunta": "Qual foi o último imprevisto que mostrou como você lidera, e o que faria diferente da próxima vez?"
   },
   {
     "day": 186,
@@ -3275,7 +3398,8 @@
     ],
     "apply": "Em crise no projeto, fale baixo, ouça e resolva um ponto de cada vez. Firmeza não precisa de grito.",
     "hook": "Crise no projeto não se resolve no grito.",
-    "hook2": "Fale baixo. Um ponto por vez."
+    "hook2": "Fale baixo. Um ponto por vez.",
+    "pergunta": "Na última crise do seu projeto, quando a sua voz subiu, e que ponto você resolveria primeiro com calma?"
   },
   {
     "day": 187,
@@ -3293,7 +3417,8 @@
     ],
     "apply": "Lembre da crise que você superou no trabalho e do que ela ensinou. Isso sustenta você hoje.",
     "hook": "Você já superou uma crise no trabalho.",
-    "hook2": "Ela ainda sustenta você."
+    "hook2": "Ela ainda sustenta você.",
+    "pergunta": "Que crise profissional que você superou lhe deu uma habilidade que serve para o problema de hoje?"
   },
   {
     "day": 188,
@@ -3311,7 +3436,8 @@
     ],
     "apply": "Cargo pequeno ou grande, faça bem o seu papel. Capricho se nota, em qualquer função.",
     "hook": "Cargo pequeno ou cargo grande.",
-    "hook2": "O capricho aparece nos dois."
+    "hook2": "O capricho aparece nos dois.",
+    "pergunta": "Que parte do seu cargo atual, mesmo pequena, você faz com menos capricho do que faria em outro posto?"
   },
   {
     "day": 189,
@@ -3329,7 +3455,8 @@
     ],
     "apply": "Num dia ruim de trabalho, descreva só os fatos, sem dramatizar. A situação costuma ser mais leve.",
     "hook": "Dia ruim de trabalho.",
-    "hook2": "Descreva os fatos, sem o drama."
+    "hook2": "Descreva os fatos, sem o drama.",
+    "pergunta": "Se você descrevesse o seu último dia ruim de trabalho só com fatos, quantos problemas reais restariam?"
   },
   {
     "day": 190,
@@ -3347,7 +3474,8 @@
     ],
     "apply": "Semana pesada de entrega? Ela acaba. Siga o plano por mais um dia e pare de contar o que falta.",
     "hook": "A semana pesada de entrega tem fim.",
-    "hook2": "Siga o plano por mais um dia."
+    "hook2": "Siga o plano por mais um dia.",
+    "pergunta": "Qual é o único passo do plano de entrega que você consegue cumprir amanhã, sem pensar no resto da semana?"
   },
   {
     "day": 191,
@@ -3364,8 +3492,9 @@
       "#resiliencia"
     ],
     "apply": "Faça hoje o trabalho pesado que você adia, como a medição ou a revisão. Conforto não gera resultado.",
-    "hook": "Nenhuma tarefa pesada fica confortável.",
-    "hook2": "Faça hoje, mesmo assim."
+    "hook": "A medição está adiada há semanas.",
+    "hook2": "Faça hoje, mesmo sem conforto.",
+    "pergunta": "O que o adiamento da medição ou da revisão já custou ao seu prazo, e quanto custará mais uma semana?"
   },
   {
     "day": 192,
@@ -3383,7 +3512,8 @@
     ],
     "apply": "O que já aconteceu no projeto não muda. Gaste a energia escolhendo a melhor resposta daqui em diante.",
     "hook": "O que já aconteceu no projeto não muda.",
-    "hook2": "A sua resposta, sim."
+    "hook2": "A sua resposta, sim.",
+    "pergunta": "Qual erro do seu projeto já está dado, e que decisão você tomaria hoje para limitar o estrago dele?"
   },
   {
     "day": 193,
@@ -3401,7 +3531,8 @@
     ],
     "apply": "Pegue hoje o problema chato da obra que todos empurram. É assim que a equipe ganha firmeza.",
     "hook": "Todo mundo empurra o problema chato da obra.",
-    "hook2": "É ele que dá firmeza à equipe."
+    "hook2": "É ele que dá firmeza à equipe.",
+    "pergunta": "Que problema chato da obra todos empurram, e o que a equipe ganharia se você o assumisse até sexta?"
   },
   {
     "day": 194,
@@ -3419,7 +3550,8 @@
     ],
     "apply": "Cliente aflito precisa de escuta, não de contágio. Ouça, acolha e responda com calma e um plano.",
     "hook": "Cliente aflito precisa de escuta.",
-    "hook2": "E de alguém que siga calmo."
+    "hook2": "E de alguém que siga calmo.",
+    "pergunta": "Na última vez que um cliente chegou aflito, você o ouviu ou absorveu a aflição, e o que mudaria?"
   },
   {
     "day": 195,
@@ -3437,7 +3569,8 @@
     ],
     "apply": "O erro na obra já aconteceu. Em vez de buscar culpado, decida o próximo passo e conduza a equipe.",
     "hook": "Procurar culpado não conserta a obra.",
-    "hook2": "Decida o próximo passo."
+    "hook2": "Decida o próximo passo.",
+    "pergunta": "No último erro da sua equipe, o que você fez primeiro: procurou culpado ou definiu o próximo passo?"
   },
   {
     "day": 196,
@@ -3455,7 +3588,8 @@
     ],
     "apply": "Encare o prazo apertado como a hora de usar o que o time treinou. Entre na reunião com ânimo.",
     "hook": "Prazo apertado é a hora do treino servir.",
-    "hook2": "Entre na reunião com ânimo."
+    "hook2": "Entre na reunião com ânimo.",
+    "pergunta": "Qual prazo apertado do seu time pode virar um teste do que vocês treinaram, e como você abriria a reunião?"
   },
   {
     "day": 197,
@@ -3473,7 +3607,8 @@
     ],
     "apply": "Ao receber uma reclamação do cliente, anote o que ela ensina sobre seu processo e ajuste.",
     "hook": "A reclamação do cliente tem uma lição.",
-    "hook2": "Anote e ajuste o processo."
+    "hook2": "Anote e ajuste o processo.",
+    "pergunta": "Que reclamação de cliente você recebeu recentemente, e que mudança no seu processo ela está pedindo?"
   },
   {
     "day": 198,
@@ -3491,7 +3626,8 @@
     ],
     "apply": "Chefe devolveu o projeto cheio de críticas? Extraia três melhorias e use na próxima revisão.",
     "hook": "O projeto voltou cheio de críticas.",
-    "hook2": "Tire dali três melhorias."
+    "hook2": "Tire dali três melhorias.",
+    "pergunta": "Dos comentários que o seu chefe fez no último projeto, que três melhorias você aplicaria na próxima revisão?"
   },
   {
     "day": 199,
@@ -3511,7 +3647,8 @@
     "original": "ecce spectaculum dignum ad quod respiciat intentus operi suo deus, ecce par deo dignum, vir fortis cum mala fortuna compositus",
     "ref": "Sobre a Providência, II.9",
     "hook": "Em dia de pressão, a equipe observa você.",
-    "hook2": "Reaja como quer que ela reaja."
+    "hook2": "Reaja como quer que ela reaja.",
+    "pergunta": "Como a sua equipe viu você reagir à última situação de pressão, e que reação gostaria que ela copiasse?"
   },
   {
     "day": 200,
@@ -3529,7 +3666,8 @@
     ],
     "apply": "Fornecedor atrasa, máquina quebra, plano muda. Tenha uma alternativa pronta e evite o susto.",
     "hook": "Fornecedor atrasa, máquina quebra.",
-    "hook2": "Tenha uma alternativa pronta."
+    "hook2": "Tenha uma alternativa pronta.",
+    "pergunta": "Qual fornecedor, máquina ou prazo do seu projeto pode falhar primeiro, e que alternativa você já teria pronta?"
   },
   {
     "day": 201,
@@ -3547,7 +3685,8 @@
     ],
     "apply": "Não monte a agenda como coreografia. Deixe folga para o imprevisto e responda sem drama.",
     "hook": "Sua agenda não é uma coreografia.",
-    "hook2": "Deixe folga para o imprevisto."
+    "hook2": "Deixe folga para o imprevisto.",
+    "pergunta": "Quanta folga a sua agenda desta semana reserva para um imprevisto, e o que você tiraria para abrir espaço?"
   },
   {
     "day": 202,
@@ -3564,8 +3703,9 @@
       "#emocoes"
     ],
     "apply": "Levou uma bronca injusta? Desabafe com alguém de confiança e volte à tarefa antes do fim do dia.",
-    "hook": "A bronca injusta dói, e pode doer.",
-    "hook2": "Desabafe e volte à tarefa."
+    "hook": "Levou bronca injusta do chefe.",
+    "hook2": "Desabafe e volte à tarefa.",
+    "pergunta": "Depois de uma bronca injusta, quanto tempo você leva para voltar à tarefa e quem poderia ouvir seu desabafo?"
   },
   {
     "day": 203,
@@ -3585,7 +3725,8 @@
     "original": "Ὡσπερ σκοπὸς πρὸς τὸ ἀποτυχεῖν οὐ τίθεται, οὕτως οὐδὲ κακοῦ φύσις ἐν κόσμῳ γίνεται.",
     "ref": "Manual, 27",
     "hook": "Quando a entrega falhar, não é sentença.",
-    "hook2": "Que habilidade ela pede de você?"
+    "hook2": "Que habilidade ela pede de você?",
+    "pergunta": "Que habilidade a última entrega que falhou estava pedindo de você, e como a treinaria nas próximas semanas?"
   },
   {
     "day": 204,
@@ -3603,7 +3744,8 @@
     ],
     "apply": "Cliente pediu um atalho que quebra o combinado? Recuse com educação e mantenha a palavra.",
     "hook": "O cliente pediu um atalho fora do combinado.",
-    "hook2": "Recuse com educação."
+    "hook2": "Recuse com educação.",
+    "pergunta": "Que pedido de um cliente ou chefe já colocou em risco a sua palavra, e como você recusaria com educação?"
   },
   {
     "day": 205,
@@ -3621,7 +3763,8 @@
     ],
     "apply": "Perdeu o cliente ou a concorrência? Liste o que resta em suas mãos e comece pelo próximo passo.",
     "hook": "Perdeu o cliente ou a concorrência.",
-    "hook2": "Liste o que ainda está na sua mão."
+    "hook2": "Liste o que ainda está na sua mão.",
+    "pergunta": "Depois da última perda de um cliente, o que ainda estava ao seu alcance, e por onde você começaria?"
   },
   {
     "day": 206,
@@ -3639,7 +3782,8 @@
     ],
     "apply": "Aquele cliente difícil ou a tarefa pesada é seu treino. Enfrente hoje, sem reclamar na copa.",
     "hook": "O cliente difícil não é o seu azar.",
-    "hook2": "É o seu treino."
+    "hook2": "É o seu treino.",
+    "pergunta": "Qual cliente ou tarefa difícil você trata como azar, e que habilidade ele treinaria em você se o enfrentasse?"
   },
   {
     "day": 207,
@@ -3657,7 +3801,8 @@
     ],
     "apply": "Antes de enviar o relatório ou prometer o prazo, confira: é correto e é verdade?",
     "hook": "Antes de prometer o prazo, duas perguntas.",
-    "hook2": "É correto? É verdade?"
+    "hook2": "É correto? É verdade?",
+    "pergunta": "Que informação ou prazo você prometeu recentemente sem ter certeza de que era verdade, e como corrigiria?"
   },
   {
     "day": 208,
@@ -3677,7 +3822,8 @@
     "original": "non est arbor solida nec fortis nisi in quam frequens ventus incursat",
     "ref": "Sobre a Providência, IV.16",
     "hook": "Prazo curto e cobrança forte.",
-    "hook2": "É assim que a raiz desce."
+    "hook2": "É assim que a raiz desce.",
+    "pergunta": "Que cobrança forte ou prazo curto da fase atual está lhe ensinando algo que você ainda não nomeou?"
   },
   {
     "day": 209,
@@ -3695,7 +3841,8 @@
     ],
     "apply": "Colega provocou na reunião? Respire, responda ao assunto e não entregue seu humor a ele.",
     "hook": "O colega provocou na reunião.",
-    "hook2": "O seu humor continua seu."
+    "hook2": "O seu humor continua seu.",
+    "pergunta": "Qual foi o assunto da última provocação em reunião, e como você responderia só a ele, sem entregar o humor?"
   },
   {
     "day": 210,
@@ -3713,7 +3860,8 @@
     ],
     "apply": "Teve atrito com um colega? Dê o primeiro passo hoje: um café ou uma mensagem simples basta.",
     "hook": "Aquele atrito antigo com o colega.",
-    "hook2": "Um café já resolve o começo."
+    "hook2": "Um café já resolve o começo.",
+    "pergunta": "Com que colega há um atrito antigo, e qual gesto simples você faria esta semana para abrir a conversa?"
   },
   {
     "day": 211,
@@ -3730,8 +3878,9 @@
       "#gratidao"
     ],
     "apply": "Lembre do antigo chefe ou mestre que ensinou o ofício a você e use algo dele no trabalho de hoje.",
-    "hook": "A saudade de quem ensinou você.",
-    "hook2": "Ela também é gratidão."
+    "hook": "Aquele chefe que ensinou o seu ofício.",
+    "hook2": "Use algo dele no trabalho hoje.",
+    "pergunta": "Que chefe ou mestre lhe ensinou o ofício, e que prática dele você aplicaria no trabalho de hoje?"
   },
   {
     "day": 212,
@@ -3749,7 +3898,8 @@
     ],
     "apply": "Meça o dia pelo que entregou com correção, não pelo elogio do chefe nem pelo conforto.",
     "hook": "O elogio do chefe não mede o seu dia.",
-    "hook2": "A sua entrega mede."
+    "hook2": "A sua entrega mede.",
+    "pergunta": "Se você medisse o seu dia só pelo que entregou com correção, que nota daria ao de ontem e por quê?"
   },
   {
     "day": 213,
@@ -3769,7 +3919,8 @@
     "original": "Nihil accidere bono viro mali potest.",
     "ref": "Sobre a Providência, II.1",
     "hook": "Perder a promoção dói.",
-    "hook2": "Perder a integridade custa mais."
+    "hook2": "Perder a integridade custa mais.",
+    "pergunta": "Que vantagem de carreira você recusaria se ela custasse a sua integridade, e como diria isso ao chefe?"
   },
   {
     "day": 214,
@@ -3787,7 +3938,8 @@
     ],
     "apply": "Antes de pedir mais estrutura ou outro cargo, veja se é necessidade real ou só desejo.",
     "hook": "Antes de pedir outro cargo, confira.",
-    "hook2": "É necessidade ou só desejo?"
+    "hook2": "É necessidade ou só desejo?",
+    "pergunta": "Que pedido de mais estrutura, verba ou cargo você tem feito, e o que prova que é necessidade e não desejo?"
   },
   {
     "day": 215,
@@ -3805,7 +3957,8 @@
     ],
     "apply": "Perdeu um contrato por não ceder no que era errado? Conte como troca: você ficou com a reputação.",
     "hook": "Perdeu o contrato por não ceder no errado.",
-    "hook2": "Não foi perda. Foi troca."
+    "hook2": "Não foi perda. Foi troca.",
+    "pergunta": "Que contrato ou cliente você já recusou por princípio, e o que sua equipe aprendeu com essa escolha?"
   },
   {
     "day": 216,
@@ -3823,7 +3976,8 @@
     ],
     "apply": "Antes de reclamar do emprego, liste o que ele dá: aprendizado, renda, equipe. Valorize isso.",
     "hook": "Antes de reclamar do emprego, faça a lista.",
-    "hook2": "Veja o que ele já entrega a você."
+    "hook2": "Veja o que ele já entrega a você.",
+    "pergunta": "Se você listasse o que seu emprego já lhe entrega, qual item mais ignora quando reclama da rotina?"
   },
   {
     "day": 217,
@@ -3841,7 +3995,8 @@
     ],
     "apply": "Que ferramenta ou reunião você chama de indispensável? Corte uma hoje e veja se faz falta.",
     "hook": "A reunião que você chama de indispensável.",
-    "hook2": "Corte uma e veja se faz falta."
+    "hook2": "Corte uma e veja se faz falta.",
+    "pergunta": "Qual reunião recorrente da sua semana você cortaria agora, e quem sentiria falta dela de verdade?"
   },
   {
     "day": 218,
@@ -3859,7 +4014,8 @@
     ],
     "apply": "Fez uma melhoria no processo? Aplique em silêncio e deixe o resultado aparecer sozinho.",
     "hook": "Melhorou o processo.",
-    "hook2": "Deixe o resultado contar."
+    "hook2": "Deixe o resultado contar.",
+    "pergunta": "Que melhoria sua no processo ficou sem aviso, e quem percebeu o resultado antes de você contar?"
   },
   {
     "day": 219,
@@ -3877,7 +4033,8 @@
     ],
     "apply": "Diante de uma proposta brilhante, descreva-a só com fatos e números antes de dizer sim.",
     "hook": "A proposta brilhante chegou à sua mesa.",
-    "hook2": "Descreva só os fatos e os números."
+    "hook2": "Descreva só os fatos e os números.",
+    "pergunta": "Qual proposta recente soou brilhante, e o que sobrou dela quando você a reduziu a fatos e números?"
   },
   {
     "day": 220,
@@ -3895,7 +4052,8 @@
     ],
     "apply": "Antes de aceitar a tarefa que só traz prestígio, pergunte se ela serve ao profissional que quer ser.",
     "hook": "Nem toda tarefa de prestígio serve a você.",
-    "hook2": "Pergunte quem você quer ser."
+    "hook2": "Pergunte quem você quer ser.",
+    "pergunta": "Que tarefa de prestígio você aceitou ou recusou este ano, e o que ela fez pelo profissional que quer ser?"
   },
   {
     "day": 221,
@@ -3913,7 +4071,8 @@
     ],
     "apply": "Com um e-mail irritante na tela, espere dez minutos antes de responder.",
     "hook": "E-mail irritante na tela.",
-    "hook2": "Espere dez minutos para responder."
+    "hook2": "Espere dez minutos para responder.",
+    "pergunta": "Qual e-mail irritante você respondeu na hora, e o que teria mudado se esperasse dez minutos?"
   },
   {
     "day": 222,
@@ -3930,8 +4089,9 @@
       "#presente"
     ],
     "apply": "Sem esperar o cenário ideal, aja com calma e justiça no escritório ou na obra que já tem.",
-    "hook": "Não espere o cenário ideal para agir bem.",
-    "hook2": "Comece no escritório que já tem."
+    "hook": "A obra não é a ideal e o prazo é hoje.",
+    "hook2": "Aja bem no escritório que já tem.",
+    "pergunta": "Que condição ideal de obra ou escritório você espera, e que parte do trabalho já dá para fazer bem agora?"
   },
   {
     "day": 223,
@@ -3949,7 +4109,8 @@
     ],
     "apply": "O bônus manda em você ou você nele? Evite decidir no trabalho só por dinheiro ou vaidade.",
     "hook": "O bônus trabalha para você.",
-    "hook2": "Ou é você que trabalha para ele?"
+    "hook2": "Ou é você que trabalha para ele?",
+    "pergunta": "Que decisão de trabalho você tomou mais pelo dinheiro ou pela vaidade do que pelo mérito do assunto?"
   },
   {
     "day": 224,
@@ -3968,8 +4129,9 @@
     "apply": "Defina o suficiente: quantas horas, quantos projetos, qual meta. Pare ali e entregue bem.",
     "original": "Μέτρον κτήσεως τὸ σῶμα ἑκάστῳ ὡς ὁ ποὺς ὑποδήματος.",
     "ref": "Manual, 39",
-    "hook": "Defina o que é suficiente no trabalho.",
-    "hook2": "Pare ali e entregue bem."
+    "hook": "Horas, projetos e metas sem limite?",
+    "hook2": "Defina o suficiente e entregue bem.",
+    "pergunta": "Quantas horas, projetos e metas formam o suficiente para você, e o que acontece quando passa disso?"
   },
   {
     "day": 225,
@@ -3987,7 +4149,8 @@
     ],
     "apply": "Comece pela tarefa que o conforto adiaria. O dia rende quando a primeira entrega vem cedo.",
     "hook": "A tarefa que o conforto quer adiar.",
-    "hook2": "Comece o dia por ela."
+    "hook2": "Comece o dia por ela.",
+    "pergunta": "Qual tarefa você empurra toda manhã para depois, e o que muda no seu dia se ela for a primeira?"
   },
   {
     "day": 226,
@@ -4005,7 +4168,8 @@
     ],
     "apply": "Se seu humor sobe e desce com bônus e cargo, lembre: seu valor profissional vai além do contracheque.",
     "hook": "Se o seu humor depende do contracheque.",
-    "hook2": "Seu valor vai além dele."
+    "hook2": "Seu valor vai além dele.",
+    "pergunta": "Quanto o seu humor na equipe oscila com bônus ou cargo, e o que sustentaria seu valor sem eles?"
   },
   {
     "day": 227,
@@ -4023,7 +4187,8 @@
     ],
     "apply": "Antes de reclamar do chefe ou da obra, cite em voz alta três coisas boas do seu trabalho.",
     "hook": "Antes de reclamar do chefe, pare.",
-    "hook2": "Cite três coisas boas do trabalho."
+    "hook2": "Cite três coisas boas do trabalho.",
+    "pergunta": "Qual reclamação sobre chefe ou obra você repete, e que pontos bons do trabalho ela esconde?"
   },
   {
     "day": 228,
@@ -4041,7 +4206,8 @@
     ],
     "apply": "Aquele projeto que você rejeita já está na sua mesa. Pergunte o que dá para fazer bem nele.",
     "hook": "O projeto que você rejeita já está na mesa.",
-    "hook2": "O que dá para fazer bem nele?"
+    "hook2": "O que dá para fazer bem nele?",
+    "pergunta": "Qual projeto na sua mesa você rejeita por dentro, e que parte dele dá para entregar bem?"
   },
   {
     "day": 229,
@@ -4061,7 +4227,8 @@
     "original": "Non esurire, non sitire, non algere.",
     "ref": "Cartas a Lucílio, 4.10",
     "hook": "O que o projeto exige e o que é capricho.",
-    "hook2": "Corte um capricho hoje."
+    "hook2": "Corte um capricho hoje.",
+    "pergunta": "No seu projeto atual, qual item é capricho e não exigência, e quem precisaria aprovar o corte?"
   },
   {
     "day": 230,
@@ -4079,7 +4246,8 @@
     ],
     "apply": "Não julgue colega por cargo ou salário. Avalie como ele trata a equipe e cumpre o combinado.",
     "hook": "Cargo e salário não dizem quem o colega é.",
-    "hook2": "Veja como ele trata a equipe."
+    "hook2": "Veja como ele trata a equipe.",
+    "pergunta": "Que colega você julga pelo cargo ou salário, e como ele de fato trata a equipe e cumpre o combinado?"
   },
   {
     "day": 231,
@@ -4097,7 +4265,8 @@
     ],
     "apply": "Confira uma medição ou revise um relatório que ninguém vai checar. Faça certo sem plateia.",
     "hook": "Ninguém vai checar aquele relatório.",
-    "hook2": "Revise mesmo assim."
+    "hook2": "Revise mesmo assim.",
+    "pergunta": "Que relatório ou medição ninguém conferiria e você revisou assim mesmo, e o que isso evitou?"
   },
   {
     "day": 232,
@@ -4114,8 +4283,9 @@
       "#virtude"
     ],
     "apply": "Capriche na qualidade da entrega e deixe o reconhecimento chegar sozinho, como consequência.",
-    "hook": "Reconhecimento não se persegue.",
-    "hook2": "Ele acompanha a boa entrega."
+    "hook": "Quer ser reconhecido pela chefia?",
+    "hook2": "Capriche na entrega, o resto vem.",
+    "pergunta": "Qual entrega recente você caprichou sem pensar em reconhecimento, e o que veio depois dela?"
   },
   {
     "day": 233,
@@ -4133,7 +4303,8 @@
     ],
     "apply": "Cargo e sobrenome não provam nada. Mostre sua competência no resultado do dia.",
     "hook": "O crachá não prova sua competência.",
-    "hook2": "O resultado do dia prova."
+    "hook2": "O resultado do dia prova.",
+    "pergunta": "Que resultado concreto desta semana sustenta sua competência melhor do que seu cargo ou sobrenome?"
   },
   {
     "day": 234,
@@ -4150,8 +4321,9 @@
       "#autenticidade"
     ],
     "apply": "Antes de decidir, anote o que você acha. Só depois pese o que chefe e colegas pensariam.",
-    "hook": "Você decide pensando no que vão achar.",
-    "hook2": "Anote antes o que você acha."
+    "hook": "Vai decidir pensando no que o chefe acha?",
+    "hook2": "Anote antes o que você acha.",
+    "pergunta": "Na última decisão importante, o que você pensava antes de pesar a opinião do chefe ou da equipe?"
   },
   {
     "day": 235,
@@ -4168,8 +4340,9 @@
       "#365diasestoicos"
     ],
     "apply": "Um trabalho bem fechado dá mais alegria que o elogio. Procure essa satisfação hoje.",
-    "hook": "Elogio passa rápido.",
-    "hook2": "O trabalho bem fechado fica."
+    "hook": "Fechou o trabalho e o elogio não veio.",
+    "hook2": "O trabalho bem fechado fica.",
+    "pergunta": "Qual trabalho você fechou bem e que satisfação ficou, mesmo sem ninguém comentar o resultado?"
   },
   {
     "day": 236,
@@ -4187,7 +4360,8 @@
     ],
     "apply": "Ninguém notou sua entrega? Trabalhe bem do mesmo jeito. Seu padrão não depende de aplauso.",
     "hook": "Ninguém notou a sua entrega.",
-    "hook2": "O seu padrão não depende disso."
+    "hook2": "O seu padrão não depende disso.",
+    "pergunta": "Que entrega sua passou despercebida, e qual padrão mínimo você manteve nela mesmo assim?"
   },
   {
     "day": 237,
@@ -4205,7 +4379,8 @@
     ],
     "apply": "Fez um bom serviço? Não precisa de elogio para saber. Entregue e siga para o próximo.",
     "hook": "Um bom serviço dispensa elogio.",
-    "hook2": "Entregue e siga para o próximo."
+    "hook2": "Entregue e siga para o próximo.",
+    "pergunta": "Depois do último serviço bem feito, quanto tempo você esperou por elogio antes de seguir adiante?"
   },
   {
     "day": 238,
@@ -4223,7 +4398,8 @@
     ],
     "apply": "Cancele uma reunião ou tarefa que só enche a agenda e use o tempo para pensar no que importa.",
     "hook": "A agenda cheia não deixa você pensar.",
-    "hook2": "Cancele uma reunião hoje."
+    "hook2": "Cancele uma reunião hoje.",
+    "pergunta": "Qual reunião ou tarefa só enche sua agenda, e o que você pensaria com essa hora livre?"
   },
   {
     "day": 239,
@@ -4241,7 +4417,8 @@
     ],
     "apply": "Antes de entrar em uma discussão, pergunte: o resultado depende de mim? Se não, siga em frente.",
     "hook": "Nem toda discussão merece a sua energia.",
-    "hook2": "O resultado depende de você?"
+    "hook2": "O resultado depende de você?",
+    "pergunta": "Em qual discussão recente o resultado não dependia de você, e o que fez com sua energia nela?"
   },
   {
     "day": 240,
@@ -4259,7 +4436,8 @@
     ],
     "apply": "Divida a tarefa maior em partes e faça uma por vez. Se a discussão chegar, siga no que começou.",
     "hook": "A tarefa grande assusta inteira.",
-    "hook2": "Faça uma parte de cada vez."
+    "hook2": "Faça uma parte de cada vez.",
+    "pergunta": "Qual tarefa grande você adia por parecer enorme, e qual é a primeira parte que cabe hoje?"
   },
   {
     "day": 241,
@@ -4277,7 +4455,8 @@
     ],
     "apply": "Antes de assumir mais um projeto, veja o peso que ele traz junto. Nem todo ganho compensa.",
     "hook": "Mais um projeto, mais um peso.",
-    "hook2": "Nem todo ganho compensa."
+    "hook2": "Nem todo ganho compensa.",
+    "pergunta": "Que projeto novo você assumiu sem medir o peso que vinha junto, e o que ele custou à sua rotina?"
   },
   {
     "day": 242,
@@ -4295,7 +4474,8 @@
     ],
     "apply": "Cargo, sala e equipe são emprestados. Trabalhe como quem cuida do que vai passar a outro.",
     "hook": "Cargo, sala e equipe são emprestados.",
-    "hook2": "Cuide como quem vai devolver."
+    "hook2": "Cuide como quem vai devolver.",
+    "pergunta": "Se passasse seu cargo adiante amanhã, o que da sua equipe e da sua sala estaria em ordem para o sucessor?"
   },
   {
     "day": 243,
@@ -4313,7 +4493,8 @@
     ],
     "apply": "Não depender do elogio do chefe é liberdade. Dê hoje uma opinião honesta sem medo da reação.",
     "hook": "Você não precisa do elogio do chefe.",
-    "hook2": "Dê hoje a sua opinião honesta."
+    "hook2": "Dê hoje a sua opinião honesta.",
+    "pergunta": "Que opinião honesta você guarda sobre o chefe por medo da reação, e como a diria com respeito?"
   },
   {
     "day": 244,
@@ -4331,7 +4512,8 @@
     ],
     "apply": "No fim do expediente, anote um erro, uma resistência e uma melhoria. Planeje o ajuste de amanhã.",
     "hook": "Três anotações no fim do expediente.",
-    "hook2": "Erro, resistência e melhoria."
+    "hook2": "Erro, resistência e melhoria.",
+    "pergunta": "Que erro, resistência e melhoria você anotaria do expediente de hoje, e qual ajuste fará amanhã?"
   },
   {
     "day": 245,
@@ -4349,7 +4531,8 @@
     ],
     "apply": "Recebeu feedback duro? Ouça até o fim, sem justificar, e pergunte o que há de verdadeiro nele.",
     "hook": "O feedback duro chegou.",
-    "hook2": "Ouça até o fim, sem se justificar."
+    "hook2": "Ouça até o fim, sem se justificar.",
+    "pergunta": "Que feedback duro você rebateu na hora, e qual parte dele, olhando agora, era verdadeira?"
   },
   {
     "day": 246,
@@ -4367,7 +4550,8 @@
     ],
     "apply": "Antes de fechar uma decisão, revise o raciocínio: que dados ele usa e o que deixou de fora?",
     "hook": "Antes de fechar a decisão, revise.",
-    "hook2": "O que o raciocínio deixou de fora?"
+    "hook2": "O que o raciocínio deixou de fora?",
+    "pergunta": "Qual decisão que você fechou recentemente deixou um dado importante de fora, e como você notou?"
   },
   {
     "day": 247,
@@ -4385,7 +4569,8 @@
     ],
     "apply": "Ao fim do dia, revise reuniões e entregas com franqueza. Ajuste o que falhou sem se condenar.",
     "hook": "Revise o dia com franqueza.",
-    "hook2": "Corrija sem se condenar."
+    "hook2": "Corrija sem se condenar.",
+    "pergunta": "Que reunião ou entrega de hoje falhou, e qual ajuste você faria sem se punir pelo erro?"
   },
   {
     "day": 248,
@@ -4402,8 +4587,9 @@
       "#365diasestoicos"
     ],
     "apply": "No pico da pressão, note se vem revolta, exagero ou fingimento. Nomeie e só então responda.",
-    "hook": "No pico da pressão, observe o que vem.",
-    "hook2": "Dê nome antes de responder."
+    "hook": "Prazo estourando e a cabeça fervendo?",
+    "hook2": "Dê nome ao que sente e responda.",
+    "pergunta": "Na última pressão forte no trabalho, veio revolta, exagero ou fingimento, e como você respondeu?"
   },
   {
     "day": 249,
@@ -4421,7 +4607,8 @@
     ],
     "apply": "Peça a alguém de outra área a opinião sobre seu projeto. Ouça sem ter resposta pronta.",
     "hook": "Você já tem certeza sobre o seu projeto.",
-    "hook2": "Peça a opinião de outra área."
+    "hook2": "Peça a opinião de outra área.",
+    "pergunta": "Quem de outra área poderia criticar seu projeto, e que resposta pronta você precisaria segurar?"
   },
   {
     "day": 250,
@@ -4441,7 +4628,8 @@
     "original": "Intellego, Lucili, non emendari me tantum, sed transfigurari.",
     "ref": "Cartas a Lucílio, 6.1",
     "hook": "Paciência se treina em reunião tensa.",
-    "hook2": "Uma repetição de cada vez."
+    "hook2": "Uma repetição de cada vez.",
+    "pergunta": "Qual reunião tensa vem pela frente, e que pequena prática de paciência você vai repetir ali?"
   },
   {
     "day": 251,
@@ -4459,7 +4647,8 @@
     ],
     "apply": "Feche e-mail e mensagens por uma hora e use esse tempo no que realmente move o projeto.",
     "hook": "Uma hora sem e-mail e sem mensagens.",
-    "hook2": "Use no que move o projeto."
+    "hook2": "Use no que move o projeto.",
+    "pergunta": "O que moveria seu projeto numa hora sem e-mail nem mensagens, e o que pode esperar esse tempo?"
   },
   {
     "day": 252,
@@ -4479,7 +4668,8 @@
     "original": "Ὅταν ἅπτεσθαί τινος ἔργου μέλλῃς, ὑπομίμνῃσκε σεαυτόν, ὁποῖόν ἐστι τὸ ἔργον.",
     "ref": "Manual, 4",
     "hook": "A visita à obra vai ter atraso e ruído.",
-    "hook2": "Decida a calma antes de sair."
+    "hook2": "Decida a calma antes de sair.",
+    "pergunta": "Que atraso ou ruído você espera na próxima visita à obra, e como pretende reagir a eles?"
   },
   {
     "day": 253,
@@ -4497,7 +4687,8 @@
     ],
     "apply": "Depois de cada entrega, anote uma lição. Quem aprende com o trabalho evolui em qualquer cargo.",
     "hook": "Cada entrega ensina alguma coisa.",
-    "hook2": "Anote uma lição ao terminar."
+    "hook2": "Anote uma lição ao terminar.",
+    "pergunta": "Qual lição da sua última entrega ainda não foi anotada, e como ela mudaria o próximo prazo?"
   },
   {
     "day": 254,
@@ -4515,7 +4706,8 @@
     ],
     "apply": "Não venda sua ética em apresentação. Cumpra o combinado e o time percebe sozinho.",
     "hook": "Ética não se vende em apresentação.",
-    "hook2": "Cumpra o combinado. O time nota."
+    "hook2": "Cumpra o combinado. O time nota.",
+    "pergunta": "Que combinado com o time você cumpriu sem alarde, e como o time percebeu isso depois?"
   },
   {
     "day": 255,
@@ -4533,7 +4725,8 @@
     ],
     "apply": "Treine dizer não em pedidos pequenos antes de enfrentar o cliente mais forte.",
     "hook": "O não ao cliente mais forte se treina.",
-    "hook2": "Comece pelos pedidos pequenos."
+    "hook2": "Comece pelos pedidos pequenos.",
+    "pergunta": "Qual pedido pequeno você pode recusar esta semana para treinar o não ao seu cliente mais forte?"
   },
   {
     "day": 256,
@@ -4551,7 +4744,8 @@
     ],
     "apply": "Explique a um novato como funciona uma tarefa sua. Ensinar revela o que você ainda não domina.",
     "hook": "Explique sua tarefa a um novato.",
-    "hook2": "Você descobre o que não domina."
+    "hook2": "Você descobre o que não domina.",
+    "pergunta": "Que ponto da sua tarefa você travou ao explicar a um novato, e o que isso mostrou que não domina?"
   },
   {
     "day": 257,
@@ -4569,7 +4763,8 @@
     ],
     "apply": "Quando um e-mail irritar, descreva só os fatos em uma frase: quem pediu, o quê, até quando.",
     "hook": "Tire o tom do e-mail que irritou.",
-    "hook2": "Quem pediu, o quê, até quando."
+    "hook2": "Quem pediu, o quê, até quando.",
+    "pergunta": "Qual e-mail irritante você reduziria hoje a uma frase: quem pediu, o quê e até quando exatamente?"
   },
   {
     "day": 258,
@@ -4587,7 +4782,8 @@
     ],
     "apply": "Colega errou? Pergunte que objetivo ele buscava. Entender a lógica corrige mais que o sermão.",
     "hook": "O colega errou tentando acertar.",
-    "hook2": "Pergunte o que ele buscava."
+    "hook2": "Pergunte o que ele buscava.",
+    "pergunta": "Qual erro recente de um colega ficou mais claro quando você perguntou o que ele buscava?"
   },
   {
     "day": 259,
@@ -4604,8 +4800,9 @@
       "#365diasestoicos"
     ],
     "apply": "Aplique uma ideia estoica em uma situação real do trabalho, como um feedback ou imprevisto.",
-    "hook": "Estoicismo que fica na leitura é enfeite.",
-    "hook2": "Aplique uma ideia hoje."
+    "hook": "Feedback duro ou imprevisto na obra hoje?",
+    "hook2": "Aplique uma ideia estoica ali.",
+    "pergunta": "Que ideia estoica você aplicaria no próximo feedback ou imprevisto, e qual seria o primeiro gesto?"
   },
   {
     "day": 260,
@@ -4623,7 +4820,8 @@
     ],
     "apply": "A falha do colega irrita? Corrija hoje um hábito seu, como atraso ou resposta seca.",
     "hook": "A falha do colega irrita você.",
-    "hook2": "Corrija hoje um hábito seu."
+    "hook2": "Corrija hoje um hábito seu.",
+    "pergunta": "Qual falha de colega mais irritou você este mês, e que hábito seu, como atraso ou resposta seca, ela expõe?"
   },
   {
     "day": 261,
@@ -4643,7 +4841,8 @@
     "original": "Ἰατρεῖόν ἐστιν τὸ τοῦ φιλοσόφου σχολεῖον.",
     "ref": "Discursos, III.23.30",
     "hook": "Peça uma crítica franca ao seu projeto.",
-    "hook2": "Fique com o desconforto primeiro."
+    "hook2": "Fique com o desconforto primeiro.",
+    "pergunta": "Quem é franco o bastante para criticar seu último projeto, e o que você faria antes de se defender?"
   },
   {
     "day": 262,
@@ -4661,7 +4860,8 @@
     ],
     "apply": "Depois de um curso ou treinamento, transforme o que aprendeu em uma mudança concreta na rotina.",
     "hook": "O curso acabou e a rotina segue igual.",
-    "hook2": "Transforme a aula em uma mudança."
+    "hook2": "Transforme a aula em uma mudança.",
+    "pergunta": "Que mudança concreta na sua rotina decorre do último treinamento que fez, e quando ela começa?"
   },
   {
     "day": 263,
@@ -4679,7 +4879,8 @@
     ],
     "apply": "Em vez de mais um curso, aplique algo que você já sabe no projeto desta semana.",
     "hook": "Você não precisa de mais um curso.",
-    "hook2": "Aplique o que já sabe."
+    "hook2": "Aplique o que já sabe.",
+    "pergunta": "Que coisa que você já sabe poderia entrar no projeto desta semana, em vez de mais um curso?"
   },
   {
     "day": 264,
@@ -4697,7 +4898,8 @@
     ],
     "apply": "Antes de apresentar ao cliente, defina como sucesso ter preparado bem. Depois, solte o resultado.",
     "hook": "A resposta do cliente não depende de você.",
-    "hook2": "A preparação depende."
+    "hook2": "A preparação depende.",
+    "pergunta": "Se o sucesso for apenas ter preparado bem a apresentação ao cliente, o que falta preparar hoje?"
   },
   {
     "day": 265,
@@ -4715,7 +4917,8 @@
     ],
     "apply": "Não espere trocar de empresa para ter paz. Mude hoje sua atitude diante de uma tensão da equipe.",
     "hook": "Trocar de empresa não garante paz.",
-    "hook2": "Mude a atitude onde você está."
+    "hook2": "Mude a atitude onde você está.",
+    "pergunta": "Que tensão da equipe você atribui ao ambiente, e que atitude sua a mudaria sem trocar de empresa?"
   },
   {
     "day": 266,
@@ -4733,7 +4936,8 @@
     ],
     "apply": "Chefe ou cliente poderoso também tem medos e vaidades. Pese a crítica dele pelo que vale.",
     "hook": "O chefe poderoso também tem medos.",
-    "hook2": "Pese a crítica pelo que ela vale."
+    "hook2": "Pese a crítica pelo que ela vale.",
+    "pergunta": "Qual crítica de chefe ou cliente poderoso você levou ao pé da letra, e que medo dele ela revelava?"
   },
   {
     "day": 267,
@@ -4751,7 +4955,8 @@
     ],
     "apply": "Vai propor uma melhoria? Prepare-se para resistência e leve dados. A ideia resiste, a piada passa.",
     "hook": "Vai propor uma melhoria no trabalho?",
-    "hook2": "Espere resistência e leve dados."
+    "hook2": "Espere resistência e leve dados.",
+    "pergunta": "Que melhoria você pretende propor, que resistência espera e quais dados levaria para a conversa?"
   },
   {
     "day": 268,
@@ -4769,7 +4974,8 @@
     ],
     "apply": "Quer uma equipe leal? Reconheça o trabalho de alguém hoje, com nome e com motivo.",
     "hook": "Lealdade de equipe começa por você.",
-    "hook2": "Reconheça alguém hoje, pelo nome."
+    "hook2": "Reconheça alguém hoje, pelo nome.",
+    "pergunta": "Quem da sua equipe fez algo esta semana que merece reconhecimento com nome e motivo, e quando você diz?"
   },
   {
     "day": 269,
@@ -4787,7 +4993,8 @@
     ],
     "apply": "Veja onde vai seu tempo de trabalho. Se é em picuinhas, mude o foco para o que gera valor.",
     "hook": "Veja onde vai o seu tempo de trabalho.",
-    "hook2": "Troque a picuinha pelo que vale."
+    "hook2": "Troque a picuinha pelo que vale.",
+    "pergunta": "Em qual picuinha da equipe seu tempo vai hoje, e que tarefa de valor ela está tirando de você?"
   },
   {
     "day": 270,
@@ -4805,7 +5012,8 @@
     ],
     "apply": "Escolha a prioridade do dia e adie o que a atrapalha, sem renegociar a cada hora.",
     "hook": "Escolha a prioridade do dia.",
-    "hook2": "E não renegocie a cada hora."
+    "hook2": "E não renegocie a cada hora.",
+    "pergunta": "Qual é a prioridade de hoje, e o que você vai adiar para protegê-la sem renegociar a cada hora?"
   },
   {
     "day": 271,
@@ -4823,7 +5031,8 @@
     ],
     "apply": "Ao fechar o expediente, pergunte o que fez bem, onde errou e o que muda amanhã. Dois minutos.",
     "hook": "Dois minutos ao fechar o expediente.",
-    "hook2": "O que fiz bem e onde errei."
+    "hook2": "O que fiz bem e onde errei.",
+    "pergunta": "Que pergunta você faria a si mesmo ao fechar o expediente, e que decisão de amanhã ela já mudaria?"
   },
   {
     "day": 272,
@@ -4841,7 +5050,8 @@
     ],
     "apply": "Falhou numa entrega? Reorganize e recomece na tarefa seguinte, sem martelar o erro o dia todo.",
     "hook": "Falhou numa entrega.",
-    "hook2": "Recomece na tarefa seguinte."
+    "hook2": "Recomece na tarefa seguinte.",
+    "pergunta": "Qual entrega falhou recentemente, e o que você reorganizou para recomeçar na tarefa seguinte?"
   },
   {
     "day": 273,
@@ -4859,7 +5069,8 @@
     ],
     "apply": "Estudar gestão só vale se virar ação. Depois do curso, escreva uma mudança que fará na equipe.",
     "hook": "Estudar gestão só vale se virar ação.",
-    "hook2": "Escreva a mudança que vai fazer."
+    "hook2": "Escreva a mudança que vai fazer.",
+    "pergunta": "Que livro ou artigo de gestão você leu sem mudar nada na equipe, e que mudança escreveria agora?"
   },
   {
     "day": 274,
@@ -4876,8 +5087,9 @@
       "#365diasestoicos"
     ],
     "apply": "Sem esperar ânimo, faça logo cedo a tarefa mais difícil. Firmeza rende mais que entusiasmo.",
-    "hook": "Não espere ânimo para começar.",
-    "hook2": "Faça cedo a tarefa mais difícil."
+    "hook": "Sem ânimo e com a tarefa mais difícil.",
+    "hook2": "Faça cedo. Firmeza rende mais.",
+    "pergunta": "Qual tarefa difícil você deixou para quando houvesse ânimo, e o que acontece se começar cedo?"
   },
   {
     "day": 275,
@@ -4895,7 +5107,8 @@
     ],
     "apply": "Ajude um colega com algo que ele não consegue, sem cobrar crédito. Utilidade começa na mesa ao lado.",
     "hook": "Ajude um colega sem cobrar crédito.",
-    "hook2": "Utilidade começa na mesa ao lado."
+    "hook2": "Utilidade começa na mesa ao lado.",
+    "pergunta": "Que colega da mesa ao lado precisa de ajuda que você pode dar esta semana sem pedir crédito?"
   },
   {
     "day": 276,
@@ -4913,7 +5126,8 @@
     ],
     "apply": "Promoção, aumento, reconhecimento: faça bem a sua parte e espere sua vez sem atropelar ninguém.",
     "hook": "A promoção ainda não chegou.",
-    "hook2": "Faça bem a sua parte e espere."
+    "hook2": "Faça bem a sua parte e espere.",
+    "pergunta": "Que promoção ou aumento você espera, e que parte do seu trabalho depende só de você agora?"
   },
   {
     "day": 277,
@@ -4931,7 +5145,8 @@
     ],
     "apply": "Faça sua parte até o fim do expediente, sem comparar com quem teve projeto maior ou mais tempo.",
     "hook": "Outro teve projeto maior e mais tempo.",
-    "hook2": "Cuide da qualidade do seu papel."
+    "hook2": "Cuide da qualidade do seu papel.",
+    "pergunta": "Com quem você compara seu projeto, e o que fica por fazer na sua parte enquanto compara?"
   },
   {
     "day": 278,
@@ -4948,8 +5163,9 @@
       "#foco"
     ],
     "apply": "Reserve uma hora sem celular para um documento que vai servir à equipe nos próximos meses.",
-    "hook": "Uma hora sem celular.",
-    "hook2": "Para o que vai servir à equipe."
+    "hook": "Um documento que a equipe vai usar meses.",
+    "hook2": "Reserve uma hora sem celular.",
+    "pergunta": "Qual documento serviria à equipe nos próximos meses, e quando você reservaria uma hora para ele?"
   },
   {
     "day": 279,
@@ -4967,7 +5183,8 @@
     ],
     "apply": "Entregue o que só você faz bem, sem imitar o estilo de ninguém. O time precisa de diferença.",
     "hook": "O time não precisa de mais uma cópia.",
-    "hook2": "Entregue o que só você faz bem."
+    "hook2": "Entregue o que só você faz bem.",
+    "pergunta": "Que entrega só você faz bem na equipe, e onde anda imitando o estilo de outra pessoa?"
   },
   {
     "day": 280,
@@ -4984,8 +5201,9 @@
       "#prioridades"
     ],
     "apply": "Proteja uma hora de foco na tarefa que mais importa e avise a equipe para não interromper.",
-    "hook": "Você vale aquilo que ocupa a sua atenção.",
-    "hook2": "Proteja uma hora de foco."
+    "hook": "A equipe interrompe sua tarefa principal.",
+    "hook2": "Proteja uma hora de foco.",
+    "pergunta": "Qual tarefa merece uma hora protegida de interrupções, e como você avisaria a equipe para não incomodar?"
   },
   {
     "day": 281,
@@ -5003,7 +5221,8 @@
     ],
     "apply": "Antes de cada entrega, pergunte por que a faz. Capricho sem plateia mostra a intenção real.",
     "hook": "Duas pessoas fazem a mesma tarefa.",
-    "hook2": "O motivo é que dá o peso."
+    "hook2": "O motivo é que dá o peso.",
+    "pergunta": "Por que você faz a sua próxima entrega, e o que mudaria nela se ninguém fosse avaliar?"
   },
   {
     "day": 282,
@@ -5021,7 +5240,8 @@
     ],
     "apply": "Comece o dia pela entrega que você defenderia como a mais importante, não pela mais barulhenta.",
     "hook": "A entrega mais importante do dia.",
-    "hook2": "Comece por ela, não pelo barulho."
+    "hook2": "Comece por ela, não pelo barulho.",
+    "pergunta": "Qual é a entrega mais importante da sua semana, e que tarefa barulhenta tem roubado sua primeira hora?"
   },
   {
     "day": 283,
@@ -5039,7 +5259,8 @@
     ],
     "apply": "Antes de aceitar uma reunião, pergunte se ela é útil e justa com quem espera sua entrega.",
     "hook": "Antes de aceitar a próxima reunião.",
-    "hook2": "Veja se ela é útil e justa."
+    "hook2": "Veja se ela é útil e justa.",
+    "pergunta": "Que reunião da sua agenda você só aceitaria se fosse útil e justa com quem espera sua entrega?"
   },
   {
     "day": 284,
@@ -5057,7 +5278,8 @@
     ],
     "apply": "Ao fim do expediente, liste o que ficou pronto, não o que ficou aberto. Corte o resto amanhã.",
     "hook": "Dia cheio não é dia produtivo.",
-    "hook2": "Liste o que ficou pronto."
+    "hook2": "Liste o que ficou pronto.",
+    "pergunta": "Do que ficou pronto no seu último dia cheio, quanto realmente andou o projeto, e o que você corta?"
   },
   {
     "day": 285,
@@ -5074,8 +5296,9 @@
       "#365diasestoicos"
     ],
     "apply": "Aplique hoje uma prática que você já conhece, como confirmar o escopo por escrito antes de começar.",
-    "hook": "Dez leituras não provam progresso.",
-    "hook2": "Um comportamento diferente prova."
+    "hook": "Começou sem confirmar o escopo por escrito.",
+    "hook2": "Pratique o que já sabe.",
+    "pergunta": "Que prática que você já conhece, como confirmar o escopo por escrito, você pula quando tem pressa?"
   },
   {
     "day": 286,
@@ -5093,7 +5316,8 @@
     ],
     "apply": "Quando um colega errar, explique o passo certo em vez de reclamar dele para os outros.",
     "hook": "Reclamar do erro alheio não conserta nada.",
-    "hook2": "Explicar o passo certo, sim."
+    "hook2": "Explicar o passo certo, sim.",
+    "pergunta": "Qual erro de colega você comentou com outros em vez de explicar a ele o passo certo?"
   },
   {
     "day": 287,
@@ -5111,7 +5335,8 @@
     ],
     "apply": "Peça ajuda ao colega antes do prazo apertar e ofereça a sua sem esperar que peçam.",
     "hook": "Nenhum prazo apertado se segura sozinho.",
-    "hook2": "Peça apoio antes do aperto."
+    "hook2": "Peça apoio antes do aperto.",
+    "pergunta": "Em qual prazo apertado você pediria ajuda hoje, e a quem ofereceria a sua antes de pedirem?"
   },
   {
     "day": 288,
@@ -5128,8 +5353,9 @@
       "#razao"
     ],
     "apply": "Diante de uma decisão difícil, pare um minuto e escolha com a cabeça, não com o humor do dia.",
-    "hook": "O humor do dia não devia decidir por você.",
-    "hook2": "Pare um minuto antes."
+    "hook": "Decisão difícil e o humor do dia pesando.",
+    "hook2": "Pare um minuto antes de decidir.",
+    "pergunta": "Qual decisão difícil está na sua mesa, e como ela mudaria se você a tomasse sem o humor do dia?"
   },
   {
     "day": 289,
@@ -5146,8 +5372,9 @@
       "#servir"
     ],
     "apply": "Ofereça a um colega uma ajuda concreta hoje, como revisar algo ou explicar um processo.",
-    "hook": "Ajuda útil ninguém recusa.",
-    "hook2": "Seja essa ajuda hoje."
+    "hook": "Um colega está atolado em um processo.",
+    "hook2": "Ofereça uma ajuda concreta hoje.",
+    "pergunta": "Que ajuda concreta, como revisar algo ou explicar um processo, você pode oferecer hoje, e a quem?"
   },
   {
     "day": 290,
@@ -5165,7 +5392,8 @@
     ],
     "apply": "Trate o estagiário e o diretor com o mesmo respeito. Caráter se mede onde ninguém olha.",
     "hook": "O estagiário e o diretor veem a mesma pessoa?",
-    "hook2": "Caráter não troca de plateia."
+    "hook2": "Caráter não troca de plateia.",
+    "pergunta": "Como você trata o estagiário e o diretor na mesma reunião, e o que um observador notaria de diferente?"
   },
   {
     "day": 291,
@@ -5182,8 +5410,9 @@
       "#365diasestoicos"
     ],
     "apply": "Quer ser visto como confiável? Cumpra hoje um prazo pequeno que ninguém iria cobrar.",
-    "hook": "Parecer confiável dá menos trabalho que ser.",
-    "hook2": "Cumpra o prazo que ninguém cobra."
+    "hook": "Um prazo pequeno que ninguém vai cobrar.",
+    "hook2": "Cumpra-o hoje, sem aplauso.",
+    "pergunta": "Que prazo pequeno você deixaria passar hoje porque ninguém cobraria, e o que isso diz sobre você?"
   },
   {
     "day": 292,
@@ -5200,8 +5429,9 @@
       "#365diasestoicos"
     ],
     "apply": "Ao ver um erro em reunião, mostre o jeito certo na sua própria fala, sem apontar o culpado.",
-    "hook": "Dá para corrigir sem apontar o culpado.",
-    "hook2": "Mostre o jeito certo na sua fala."
+    "hook": "Viu um erro na reunião e o culpado está ali.",
+    "hook2": "Mostre o jeito certo na sua fala.",
+    "pergunta": "Qual erro de colega você já corrigiu apontando o dedo, e como refaria isso na sua própria fala?"
   },
   {
     "day": 293,
@@ -5218,8 +5448,9 @@
       "#pratica"
     ],
     "apply": "Transforme o último curso em prática: aplique uma ideia nova no projeto que está tocando agora.",
-    "hook": "Curso acumulado ainda não é conhecimento.",
-    "hook2": "Aplique uma ideia hoje."
+    "hook": "Você fez o curso, mas o projeto não mudou.",
+    "hook2": "Aplique uma ideia no projeto hoje.",
+    "pergunta": "Qual ideia do último curso você poderia testar esta semana, e em qual tarefa real do projeto?"
   },
   {
     "day": 294,
@@ -5236,8 +5467,9 @@
       "#honestidade"
     ],
     "apply": "Se a agenda já está cheia, diga não ou renegocie o prazo. Entregar menos e bem vale mais.",
-    "hook": "Aceitar tudo não prova que você é capaz.",
-    "hook2": "Dizer não também é cumprir."
+    "hook": "A agenda está lotada e chega mais um pedido.",
+    "hook2": "Renegocie o prazo com honestidade.",
+    "pergunta": "Qual compromisso da sua semana você não vai cumprir bem, e com quem precisa renegociar o prazo?"
   },
   {
     "day": 295,
@@ -5254,8 +5486,9 @@
       "#365diasestoicos"
     ],
     "apply": "Explique de novo, com calma, ao colega novo. Equipe forte se constrói com paciência diária.",
-    "hook": "Explicar duas vezes não é perda de tempo.",
-    "hook2": "É assim que se forma equipe."
+    "hook": "O colega novo pergunta pela segunda vez.",
+    "hook2": "Explique de novo, sem suspirar.",
+    "pergunta": "Qual explicação você já deu ao colega novo com pressa, e como daria a mesma explicação hoje?"
   },
   {
     "day": 296,
@@ -5273,7 +5506,8 @@
     ],
     "apply": "Documente o que você faz como se outro fosse assumir amanhã. Quem herdar vai agradecer.",
     "hook": "Alguém vai herdar o que você faz hoje.",
-    "hook2": "Deixe documentado."
+    "hook2": "Deixe documentado.",
+    "pergunta": "Se outra pessoa assumisse seu trabalho amanhã, o que ela não encontraria documentado?"
   },
   {
     "day": 297,
@@ -5290,8 +5524,9 @@
       "#365diasestoicos"
     ],
     "apply": "Pegue a tarefa adiada, feche as abas e trabalhe vinte minutos nela. Sem esperar clima ideal.",
-    "hook": "O momento perfeito para a tarefa não vem.",
-    "hook2": "Vinte minutos agora já servem."
+    "hook": "A tarefa adiada continua na sua lista.",
+    "hook2": "Vinte minutos agora já servem.",
+    "pergunta": "Qual tarefa você empurra há dias, e o que tiraria de cena nos próximos vinte minutos para começá-la?"
   },
   {
     "day": 298,
@@ -5308,8 +5543,9 @@
       "#365diasestoicos"
     ],
     "apply": "Agradeça hoje, de forma direta, a quem lhe ensinou o ofício, seja chefe, colega ou mestre de obra.",
-    "hook": "Ninguém aprende o ofício sozinho.",
-    "hook2": "Já agradeceu a quem ensinou?"
+    "hook": "O chefe que lhe ensinou o ofício.",
+    "hook2": "Já disse a ele o quanto valeu?",
+    "pergunta": "Quem lhe ensinou o ofício e ainda não ouviu isso de você, e o que diria a essa pessoa?"
   },
   {
     "day": 299,
@@ -5327,7 +5563,8 @@
     ],
     "apply": "Antes de aceitar o projeto, confira tempo, equipe e competência. Dizer não cedo evita falhar tarde.",
     "hook": "Antes de aceitar o projeto, avalie a si mesmo.",
-    "hook2": "Dizer não cedo evita falhar tarde."
+    "hook2": "Dizer não cedo evita falhar tarde.",
+    "pergunta": "Qual projeto você aceitou sem checar tempo, equipe e competência, e o que aconteceu depois?"
   },
   {
     "day": 300,
@@ -5345,7 +5582,8 @@
     ],
     "apply": "Se você diz valorizar prazo e honestidade, confira se a agenda de hoje comprova isso.",
     "hook": "Você diz que valoriza prazo e honestidade.",
-    "hook2": "Confira na agenda de hoje."
+    "hook2": "Confira na agenda de hoje.",
+    "pergunta": "Qual valor você diz ter no trabalho que a sua agenda desta semana não comprova?"
   },
   {
     "day": 301,
@@ -5362,8 +5600,9 @@
       "#365diasestoicos"
     ],
     "apply": "Se a tarefa for sua, entregue sem alarde. Se faltar competência, chame quem complete, sem vergonha.",
-    "hook": "Tarefa bem feita dispensa anúncio.",
-    "hook2": "E pedir reforço dispensa vergonha."
+    "hook": "A tarefa é sua e ninguém está olhando.",
+    "hook2": "Falta competência? Chame reforço.",
+    "pergunta": "Em que tarefa atual você tenta dar conta sozinho quando deveria chamar alguém para completá-la?"
   },
   {
     "day": 302,
@@ -5381,7 +5620,8 @@
     ],
     "apply": "Veja quem na equipe está sobrecarregado e assuma parte do problema dele, sem esperar pedido.",
     "hook": "Tem alguém sobrecarregado na sua equipe.",
-    "hook2": "Não espere o pedido de ajuda."
+    "hook2": "Não espere o pedido de ajuda.",
+    "pergunta": "Quem da sua equipe está carregando mais do que aguenta, e que parte você poderia assumir?"
   },
   {
     "day": 303,
@@ -5399,7 +5639,8 @@
     ],
     "apply": "Com o colega difícil, cumpra o que o papel pede: retorno no prazo e educação, mesmo sem simpatia.",
     "hook": "Colega difícil não cancela o seu dever.",
-    "hook2": "Prazo e educação seguem valendo."
+    "hook2": "Prazo e educação seguem valendo.",
+    "pergunta": "Com qual colega difícil você tem cumprido menos do que o seu papel pede, e o que faltou?"
   },
   {
     "day": 304,
@@ -5417,7 +5658,8 @@
     ],
     "apply": "No fim do expediente, cheque: decidi com clareza, ajudei alguém e aceitei o que não dava mudar?",
     "hook": "Três perguntas para o fim do expediente.",
-    "hook2": "Clareza, utilidade e aceitação."
+    "hook2": "Clareza, utilidade e aceitação.",
+    "pergunta": "Qual decisão de hoje você tomaria diferente, e quem deixou de receber ajuda sua no expediente?"
   },
   {
     "day": 305,
@@ -5435,7 +5677,8 @@
     ],
     "apply": "Aquela discussão de e-mail vai importar daqui a um ano? Se não, responda curto e siga.",
     "hook": "A discussão de e-mail encolhe vista de longe.",
-    "hook2": "Responda curto e siga."
+    "hook2": "Responda curto e siga.",
+    "pergunta": "Qual discussão por e-mail está consumindo sua atenção, e o que mudaria se você respondesse em duas linhas?"
   },
   {
     "day": 306,
@@ -5452,8 +5695,9 @@
       "#humildade"
     ],
     "apply": "Se a decisão do grupo for boa para o projeto, ceda no seu detalhe e apoie a equipe sem azedar.",
-    "hook": "Ceder no detalhe não é perder.",
-    "hook2": "É apoiar o que serve ao projeto."
+    "hook": "O grupo decidiu diferente do seu plano.",
+    "hook2": "Ceda no detalhe e apoie.",
+    "pergunta": "Em que detalhe você insiste contra a decisão do grupo, e o que o projeto ganha se você ceder?"
   },
   {
     "day": 307,
@@ -5471,7 +5715,8 @@
     ],
     "apply": "Antes de mudar um processo, pense em quem recebe o resultado depois de você e avise essa pessoa.",
     "hook": "Mudar um processo mexe com quem vem depois.",
-    "hook2": "Avise essa pessoa antes."
+    "hook2": "Avise essa pessoa antes.",
+    "pergunta": "Qual mudança de processo você fez sem avisar quem recebe o resultado depois de você?"
   },
   {
     "day": 308,
@@ -5488,8 +5733,9 @@
       "#consciencia"
     ],
     "apply": "Na decisão de hoje, pergunte: eu assinaria isso se todos soubessem como foi feito?",
-    "hook": "Decida como se todos fossem saber como foi.",
-    "hook2": "Se não assinaria, não faça."
+    "hook": "A decisão de hoje sairia igual à vista de todos?",
+    "hook2": "Se não assinaria, não faça.",
+    "pergunta": "Qual decisão recente você não assinaria se todos soubessem exatamente como foi tomada?"
   },
   {
     "day": 309,
@@ -5507,7 +5753,8 @@
     ],
     "apply": "Ouça com o mesmo respeito o terceirizado e o gerente. Quem é de outra área também é do time.",
     "hook": "Quem é de outra área também é do time.",
-    "hook2": "Ouça com o mesmo respeito."
+    "hook2": "Ouça com o mesmo respeito.",
+    "pergunta": "Com que pessoa de outra área você costuma ser mais seco, e o que muda se a ouvir como ouve seu gerente?"
   },
   {
     "day": 310,
@@ -5525,7 +5772,8 @@
     ],
     "apply": "Diante do pico de pressão, pergunte: isso importa daqui a seis meses? Resolva o que importa.",
     "hook": "A pressão de hoje importa daqui a seis meses?",
-    "hook2": "Resolva o que importa."
+    "hook2": "Resolva o que importa.",
+    "pergunta": "Qual pressão desta semana ainda importará daqui a seis meses, e qual você trata como urgente à toa?"
   },
   {
     "day": 311,
@@ -5545,7 +5793,8 @@
     "original": "Idem est ergo beate vivere et secundum naturam.",
     "ref": "Sobre a Vida Feliz, 8.2",
     "hook": "A pressa de hoje é o retrabalho de amanhã.",
-    "hook2": "Calma também é produtividade."
+    "hook2": "Calma também é produtividade.",
+    "pergunta": "Que retrabalho recente nasceu da sua pressa, e em que etapa você poderia ter parado para conferir?"
   },
   {
     "day": 312,
@@ -5563,7 +5812,8 @@
     ],
     "apply": "Quando o cronograma desandar, replaneje a partir do que é real, não do que estava no papel.",
     "hook": "O cronograma desandou.",
-    "hook2": "Replaneje a partir do que é real."
+    "hook2": "Replaneje a partir do que é real.",
+    "pergunta": "Qual parte do cronograma já não corresponde à obra real, e o que você replanejaria hoje?"
   },
   {
     "day": 313,
@@ -5580,8 +5830,9 @@
       "#confianca"
     ],
     "apply": "Se o imprevisto chegou, trate-o como parte do plano. Reorganize a semana em vez de reclamar.",
-    "hook": "Imprevisto não é exceção ao plano.",
-    "hook2": "Reorganize a semana e siga."
+    "hook": "A semana saiu do plano por um imprevisto.",
+    "hook2": "Reorganize a semana e siga.",
+    "pergunta": "Que imprevisto desta semana você ainda trata como exceção, e o que reorganizaria para absorvê-lo?"
   },
   {
     "day": 314,
@@ -5598,8 +5849,9 @@
       "#conhecimento"
     ],
     "apply": "Ouça a opinião contrária na reunião e revise seu plano se ela tiver fundamento.",
-    "hook": "A opinião contrária pode ter fundamento.",
-    "hook2": "Ouça antes de defender seu plano."
+    "hook": "Na reunião, alguém discorda do seu plano.",
+    "hook2": "Ouça antes de defender.",
+    "pergunta": "Qual opinião contrária na última reunião você descartou rápido demais, e o que ela acertava?"
   },
   {
     "day": 315,
@@ -5616,8 +5868,9 @@
       "#coragem"
     ],
     "apply": "Se um superior tentar intimidar, mantenha o tom firme e apresente os fatos. Seu valor não é dele.",
-    "hook": "Cargo nenhum define o seu valor.",
-    "hook2": "Diante da intimidação, fatos."
+    "hook": "Um superior tenta intimidar você na reunião.",
+    "hook2": "Responda com fatos, não com medo.",
+    "pergunta": "Diante de um superior que tenta intimidar, quais fatos você levaria para sustentar sua posição?"
   },
   {
     "day": 316,
@@ -5635,7 +5888,8 @@
     ],
     "apply": "Se um projeto acabou ou um processo caiu, pergunte o que dá para reaproveitar no próximo.",
     "hook": "Todo projeto que acaba deixa material.",
-    "hook2": "Veja o que serve ao próximo."
+    "hook2": "Veja o que serve ao próximo.",
+    "pergunta": "Do último projeto encerrado, que material, método ou contato você poderia reaproveitar no próximo?"
   },
   {
     "day": 317,
@@ -5653,7 +5907,8 @@
     ],
     "apply": "Antes de responder o e-mail que irritou, respire e releia. Resposta pensada vale mais que rápida.",
     "hook": "O e-mail que irritou pode esperar um minuto.",
-    "hook2": "Respire, releia, depois responda."
+    "hook2": "Respire, releia, depois responda.",
+    "pergunta": "Qual resposta por e-mail você enviou irritado, e como ela ficaria depois de uma releitura sem pressa?"
   },
   {
     "day": 318,
@@ -5670,8 +5925,9 @@
       "#autoestima"
     ],
     "apply": "Não entre em fofoca nem em jogo sujo hoje, nem pequeno. Aja como o profissional que quer ser.",
-    "hook": "Jogo sujo pequeno ainda é jogo sujo.",
-    "hook2": "Fique fora dele hoje."
+    "hook": "A fofoca da equipe chegou até você.",
+    "hook2": "Fique fora dela hoje.",
+    "pergunta": "Que fofoca ou jogo sujo apareceu no seu time esta semana, e como você ficaria de fora dele?"
   },
   {
     "day": 319,
@@ -5689,7 +5945,8 @@
     ],
     "apply": "Diante de um aborrecimento no trabalho, lembre do projeto inteiro. A maioria dos problemas é pequena.",
     "hook": "O aborrecimento é menor que o projeto inteiro.",
-    "hook2": "Devolva a ele o tamanho real."
+    "hook2": "Devolva a ele o tamanho real.",
+    "pergunta": "Qual aborrecimento de hoje ocupa mais espaço na sua cabeça do que no andamento do projeto?"
   },
   {
     "day": 320,
@@ -5706,8 +5963,9 @@
       "#equilibrio"
     ],
     "apply": "Faça uma pausa de cinco minutos longe da tela entre uma tarefa e outra. Volte com a mente clara.",
-    "hook": "Só agir cansa. Só contemplar paralisa.",
-    "hook2": "Faça uma pausa entre as tarefas."
+    "hook": "Oito horas seguidas na tela sem pausa.",
+    "hook2": "Pare cinco minutos entre tarefas.",
+    "pergunta": "Em que momento do expediente uma pausa de cinco minutos teria evitado um erro ou uma resposta seca?"
   },
   {
     "day": 321,
@@ -5725,7 +5983,8 @@
     ],
     "apply": "Confira o trabalho que ninguém vai revisar, como se o cliente fosse abrir. Seu padrão é seu.",
     "hook": "O trabalho que ninguém vai revisar.",
-    "hook2": "Confira mesmo assim."
+    "hook2": "Confira mesmo assim.",
+    "pergunta": "Que entrega sua ninguém vai revisar, e o que você conferiria nela se o cliente fosse abri-la?"
   },
   {
     "day": 322,
@@ -5743,7 +6002,8 @@
     ],
     "apply": "Se a cabeça está cheia de miudezas, saia da mesa por cinco minutos e volte à pauta principal.",
     "hook": "Cabeça cheia de miudezas perde a pauta.",
-    "hook2": "Saia da mesa por cinco minutos."
+    "hook2": "Saia da mesa por cinco minutos.",
+    "pergunta": "Que miudeza está tomando a sua pauta, e o que você deixaria de lado para voltar ao assunto principal?"
   },
   {
     "day": 323,
@@ -5761,7 +6021,8 @@
     ],
     "apply": "Procure um canto calmo na empresa ou na obra e fique cinco minutos sem celular antes de decidir.",
     "hook": "Antes de decidir, procure um canto calmo.",
-    "hook2": "Fique em silêncio, sem celular."
+    "hook2": "Fique em silêncio, sem celular.",
+    "pergunta": "Qual decisão desta semana pede cinco minutos de silêncio antes de você dar a resposta?"
   },
   {
     "day": 324,
@@ -5778,8 +6039,9 @@
       "#ordem"
     ],
     "apply": "Diante de uma contrariedade, como a obra parada, procure o que ela ensina e dê o próximo passo.",
-    "hook": "A contrariedade chegou e reclamar não resolve.",
-    "hook2": "Procure o que ela ensina."
+    "hook": "A obra parou e reclamar não destrava.",
+    "hook2": "Ache o que ela ensina.",
+    "pergunta": "Que contrariedade deste mês ensinou algo, e qual próximo passo você ainda não deu por causa dela?"
   },
   {
     "day": 325,
@@ -5797,7 +6059,8 @@
     ],
     "apply": "Lembre quem depende do seu trabalho depois de você, como o setor seguinte ou o cliente final.",
     "hook": "Seu trabalho não termina na sua mesa.",
-    "hook2": "Alguém depende dele mais adiante."
+    "hook2": "Alguém depende dele mais adiante.",
+    "pergunta": "Quem recebe o seu trabalho depois de você, e o que essa pessoa precisa que você entregue melhor?"
   },
   {
     "day": 326,
@@ -5814,8 +6077,9 @@
       "#humanidade"
     ],
     "apply": "Cumprimente o porteiro, o motorista e o atendente pelo nome. Respeito vale para todos os níveis.",
-    "hook": "O porteiro e o motorista têm nome.",
-    "hook2": "Cumprimente cada um por ele."
+    "hook": "Na entrada da empresa, o porteiro tem nome.",
+    "hook2": "Cumprimente-o pelo nome.",
+    "pergunta": "Quantas pessoas do seu local de trabalho você cumprimenta todo dia sem saber o nome delas?"
   },
   {
     "day": 327,
@@ -5833,7 +6097,8 @@
     ],
     "apply": "Antes de cuidar da apresentação, revise se a entrega é honesta e bem-feita.",
     "hook": "Apresentação bonita não salva entrega fraca.",
-    "hook2": "Revise primeiro a entrega."
+    "hook2": "Revise primeiro a entrega.",
+    "pergunta": "Qual entrega sua estava mais bonita na apresentação do que sólida no conteúdo, e o que revisaria?"
   },
   {
     "day": 328,
@@ -5850,8 +6115,9 @@
       "#proporcao"
     ],
     "apply": "Troque a preocupação sem saída por uma ação concreta: ligue, envie, resolva um pendente agora.",
-    "hook": "Preocupação sem saída não resolve pendência.",
-    "hook2": "Ligue, envie, resolva uma agora."
+    "hook": "Tem um pendente e você só se preocupa.",
+    "hook2": "Ligue, envie, resolva uma agora.",
+    "pergunta": "Qual pendente você só remói, e quem precisa receber sua ligação ou mensagem hoje para resolvê-lo?"
   },
   {
     "day": 329,
@@ -5869,7 +6135,8 @@
     ],
     "apply": "Mesmo no projeto que você não escolheu, pratique pontualidade e clareza. Ninguém tira seu padrão.",
     "hook": "Você não escolheu o projeto.",
-    "hook2": "O padrão ainda é escolha sua."
+    "hook2": "O padrão ainda é escolha sua.",
+    "pergunta": "Em um projeto que você não escolheu, qual padrão seu o time poderia notar nesta semana?"
   },
   {
     "day": 330,
@@ -5887,7 +6154,8 @@
     ],
     "apply": "Ao se irritar com um colega, lembre que ele também carrega pressão. Fale com ele como parceiro.",
     "hook": "O colega que irrita também está sob pressão.",
-    "hook2": "Fale com ele como parceiro."
+    "hook2": "Fale com ele como parceiro.",
+    "pergunta": "Que pressão o colega que mais irrita você pode estar carregando, e como o abordaria como parceiro?"
   },
   {
     "day": 331,
@@ -5905,7 +6173,8 @@
     ],
     "apply": "Aceite o que já foi decidido, como prazo fixo ou verba, e use a energia no que ainda se negocia.",
     "hook": "Prazo fixo e verba definida não se discutem.",
-    "hook2": "Gaste energia no que se negocia."
+    "hook2": "Gaste energia no que se negocia.",
+    "pergunta": "Qual prazo ou verba já definidos você ainda tenta renegociar, e qual ponto aberto merece essa energia?"
   },
   {
     "day": 332,
@@ -5923,7 +6192,8 @@
     ],
     "apply": "No fim do dia, reveja uma decisão tomada, como um aceite de prazo, e seja honesto sobre o motivo.",
     "hook": "Por que você aceitou aquele prazo?",
-    "hook2": "Responda sem justificativas."
+    "hook2": "Responda sem justificativas.",
+    "pergunta": "Que prazo você aceitou nesta semana por receio de dizer não, e qual foi o motivo real?"
   },
   {
     "day": 333,
@@ -5940,8 +6210,9 @@
       "#atencao"
     ],
     "apply": "Observe um processo da rotina que você nunca questionou e note onde há um detalhe a melhorar.",
-    "hook": "A rotina esconde o que pode melhorar.",
-    "hook2": "Olhe de novo um processo antigo."
+    "hook": "Aquele processo antigo ninguém questiona.",
+    "hook2": "Olhe de novo e ache a melhoria.",
+    "pergunta": "Qual processo da sua rotina ninguém questiona há anos, e que detalhe nele você mudaria primeiro?"
   },
   {
     "day": 334,
@@ -5959,7 +6230,8 @@
     ],
     "apply": "Se um problema inesperado surgir, lembre que imprevisto faz parte do projeto. Respire e organize.",
     "hook": "Nenhum projeto corre sem surpresa.",
-    "hook2": "Respire e organize."
+    "hook2": "Respire e organize.",
+    "pergunta": "Qual surpresa do último projeto você poderia ter previsto, e o que colocaria no plano do próximo?"
   },
   {
     "day": 335,
@@ -5976,8 +6248,9 @@
       "#beneficios"
     ],
     "apply": "Ajude hoje um colega que não costuma agradecer. O trabalho bem feito não depende de aplauso.",
-    "hook": "Ajudar só quem agradece é fazer negócio.",
-    "hook2": "Ajude também quem não agradece."
+    "hook": "O colega nunca agradece quando você ajuda.",
+    "hook2": "Ajude mesmo assim.",
+    "pergunta": "Que colega raramente agradece quando você ajuda, e você continuaria ajudando do mesmo jeito?"
   },
   {
     "day": 336,
@@ -5994,8 +6267,9 @@
       "#recomeco"
     ],
     "apply": "Escolha um princípio e defina como ele aparece na sua rotina de trabalho até o fim do ano.",
-    "hook": "Já houve leitura suficiente neste ano.",
-    "hook2": "Agora o que conta é aplicar."
+    "hook": "Faltam semanas para fechar o ano de trabalho.",
+    "hook2": "Escolha um princípio e aplique.",
+    "pergunta": "Qual princípio estoico você aplicaria nas reuniões e entregas até o fim do ano, e em que situação?"
   },
   {
     "day": 337,
@@ -6013,7 +6287,8 @@
     ],
     "apply": "Entregue a versão boa agora em vez de esperar a perfeita. Dá para refinar depois com feedback.",
     "hook": "A versão perfeita ainda não saiu da gaveta.",
-    "hook2": "Entregue a boa e refine depois."
+    "hook2": "Entregue a boa e refine depois.",
+    "pergunta": "O que você segura na gaveta esperando ficar perfeito e poderia entregar hoje para receber feedback?"
   },
   {
     "day": 338,
@@ -6030,8 +6305,9 @@
       "#365diasestoicos"
     ],
     "apply": "Nomeie o defeito sem rodeio, como procrastinar ou interromper, e defina uma ação pequena contra ele.",
-    "hook": "Defeito sem nome não tem conserto.",
-    "hook2": "Chame o seu sem rodeio."
+    "hook": "Adiar entregas e interromper colegas.",
+    "hook2": "Dê nome ao seu e aja hoje.",
+    "pergunta": "Qual defeito seu mais atrapalha a equipe, e que ação pequena você assumiria contra ele esta semana?"
   },
   {
     "day": 339,
@@ -6049,7 +6325,8 @@
     ],
     "apply": "Reserve quinze minutos sem tela e sem reunião para pensar. Muita decisão melhora no silêncio.",
     "hook": "Quinze minutos sem tela e sem reunião.",
-    "hook2": "Muita decisão melhora no silêncio."
+    "hook2": "Muita decisão melhora no silêncio.",
+    "pergunta": "Que decisão pendente ganharia clareza se você passasse quinze minutos sozinho, sem tela e sem reunião?"
   },
   {
     "day": 340,
@@ -6066,8 +6343,9 @@
       "#365diasestoicos"
     ],
     "apply": "Por mais experiente que seja, peça revisão do seu trabalho hoje. Ninguém está acima de erros.",
-    "hook": "Experiência não coloca ninguém acima do erro.",
-    "hook2": "Peça revisão do seu trabalho."
+    "hook": "Anos de experiência não dispensam revisão.",
+    "hook2": "Peça revisão do seu trabalho.",
+    "pergunta": "Quem poderia revisar seu próximo trabalho com olhar crítico, e o que você teme que essa pessoa encontre?"
   },
   {
     "day": 341,
@@ -6084,8 +6362,9 @@
       "#365diasestoicos"
     ],
     "apply": "Ao fim do dia, pergunte se suas horas renderam algo digno. Mantenha o que funcionou e mude o resto.",
-    "hook": "Dia cheio não é o mesmo que dia bem usado.",
-    "hook2": "Confira o que as horas renderam."
+    "hook": "Agenda cheia não significa dia bem usado.",
+    "hook2": "Confira o que as horas renderam.",
+    "pergunta": "Que reunião ou tarefa desta semana não rendeu nada digno do tempo gasto, e o que você cortaria?"
   },
   {
     "day": 342,
@@ -6103,7 +6382,8 @@
     ],
     "apply": "Tenha coragem de propor sua ideia sem saber a reação e cuidado com o texto que vai enviar.",
     "hook": "Coragem para propor, cuidado ao escrever.",
-    "hook2": "A reação dos outros não é sua."
+    "hook2": "A reação dos outros não é sua.",
+    "pergunta": "Que proposta você vem segurando por medo da reação, e como escreveria o texto com cuidado?"
   },
   {
     "day": 343,
@@ -6120,8 +6400,9 @@
       "#presenca"
     ],
     "apply": "Três vezes hoje, pergunte-se: estou em foco ou no piloto automático? Ajuste na hora.",
-    "hook": "Foco ou piloto automático?",
-    "hook2": "Pergunte-se três vezes hoje."
+    "hook": "Metade do expediente foi no piloto automático.",
+    "hook2": "Pergunte-se três vezes hoje.",
+    "pergunta": "Em que momento do seu expediente você agiu no piloto automático, e o que perdeu por isso?"
   },
   {
     "day": 344,
@@ -6139,7 +6420,8 @@
     ],
     "apply": "Responda o e-mail pendente e feche a conversa adiada antes de sair. Amanhã começa limpo.",
     "hook": "Não leve para amanhã a conversa adiada.",
-    "hook2": "Feche o dia de contas em dia."
+    "hook2": "Feche o dia de contas em dia.",
+    "pergunta": "Qual conversa ou e-mail você vem adiando e resolveria antes de sair do trabalho hoje?"
   },
   {
     "day": 345,
@@ -6157,7 +6439,8 @@
     ],
     "apply": "Quando um comentário do chefe ou do cliente incomodar, veja o que depende de você antes de reagir.",
     "hook": "O comentário do cliente incomodou.",
-    "hook2": "Veja o que depende de você."
+    "hook2": "Veja o que depende de você.",
+    "pergunta": "Qual comentário do chefe ou do cliente mexeu com você, e o que nele realmente depende de você?"
   },
   {
     "day": 346,
@@ -6174,8 +6457,9 @@
       "#realismo"
     ],
     "apply": "Comemore a melhoria pequena do dia, como um relatório mais claro, e não cobre a revolução.",
-    "hook": "Esperar a revolução é um jeito de não começar.",
-    "hook2": "Valorize o avanço pequeno de hoje."
+    "hook": "O relatório ficou um pouco mais claro hoje.",
+    "hook2": "Valorize o avanço pequeno.",
+    "pergunta": "Que melhoria pequena do seu trabalho passou sem reconhecimento esta semana, e quem deveria ter notado?"
   },
   {
     "day": 347,
@@ -6193,7 +6477,8 @@
     ],
     "apply": "Se você valoriza transparência, informe hoje o atraso ao cliente antes que ele pergunte.",
     "hook": "Transparência se prova quando há atraso.",
-    "hook2": "Avise antes que perguntem."
+    "hook2": "Avise antes que perguntem.",
+    "pergunta": "Qual verdade incômoda sobre o andamento da obra você ainda não contou ao cliente, e quando contará?"
   },
   {
     "day": 348,
@@ -6210,8 +6495,9 @@
       "#365diasestoicos"
     ],
     "apply": "Na discordância, comece por onde vocês concordam, como qualidade e prazo, e depois discuta o método.",
-    "hook": "Quase toda discordância é sobre o método.",
-    "hook2": "Comece pelo que há em comum."
+    "hook": "Você e o colega discordam do método.",
+    "hook2": "Comece pelo que há em comum.",
+    "pergunta": "Em qual discordância atual com um colega vocês concordam no objetivo e divergem só no método?"
   },
   {
     "day": 349,
@@ -6228,8 +6514,9 @@
       "#365diasestoicos"
     ],
     "apply": "Resolva hoje a conversa ou pendência que você vem evitando. Não deixe nada importante em aberto.",
-    "hook": "Há uma conversa que você vem evitando.",
-    "hook2": "Não a deixe em aberto."
+    "hook": "Há uma conversa de trabalho que você evita.",
+    "hook2": "Não a deixe em aberto.",
+    "pergunta": "Que conversa de trabalho você vem evitando, e o que de pior aconteceria se ela fosse hoje?"
   },
   {
     "day": 350,
@@ -6246,8 +6533,9 @@
       "#vidafeliz"
     ],
     "apply": "Liste o que realmente melhora seus dias de trabalho e o que só parece ajudar. Corte o segundo grupo.",
-    "hook": "Nem tudo que parece ajudar melhora o seu dia.",
-    "hook2": "Liste e corte o que só parece."
+    "hook": "O que no seu expediente só parece ajudar?",
+    "hook2": "Liste e corte o que só parece.",
+    "pergunta": "Que hábito do seu expediente parece ajudar, mas na prática consome tempo, e quando você o cortaria?"
   },
   {
     "day": 351,
@@ -6264,8 +6552,9 @@
       "#365diasestoicos"
     ],
     "apply": "Revise o dia: que decisão foi impulso, que informação aceitei sem checar? Anote um ajuste.",
-    "hook": "Quantas decisões de hoje foram impulso?",
-    "hook2": "Revise o dia e anote um ajuste."
+    "hook": "No fim do expediente, revise as decisões.",
+    "hook2": "Qual foi impulso? Anote um ajuste.",
+    "pergunta": "Qual decisão desta semana foi impulso, e qual informação você aceitou sem checar a fonte?"
   },
   {
     "day": 352,
@@ -6282,8 +6571,9 @@
       "#viverbem"
     ],
     "apply": "Termine uma tarefa antes de abrir a próxima. Feche a aba, silencie o chat e entregue de uma vez.",
-    "hook": "Uma tarefa de cada vez, até o fim.",
-    "hook2": "Feche a aba e silencie o chat."
+    "hook": "Chat apitando no meio da tarefa.",
+    "hook2": "Termine antes de abrir a próxima.",
+    "pergunta": "O que costuma interromper você no meio de uma tarefa, e o que desligaria para concluí-la?"
   },
   {
     "day": 353,
@@ -6301,7 +6591,8 @@
     ],
     "apply": "Almoce com quem lhe faz pensar melhor e reduza a roda de reclamação. Companhia molda o rendimento.",
     "hook": "A roda de reclamação também molda você.",
-    "hook2": "Escolha melhor a companhia."
+    "hook2": "Escolha melhor a companhia.",
+    "pergunta": "Com quem do trabalho você conversa e sai pensando melhor, e quando almoçaria com essa pessoa?"
   },
   {
     "day": 354,
@@ -6318,8 +6609,9 @@
       "#autocontrole"
     ],
     "apply": "Ao receber o e-mail que irrita, espere dez segundos e leia de novo antes de responder.",
-    "hook": "Entre a irritação e a resposta há um espaço.",
-    "hook2": "Use dez segundos dele."
+    "hook": "Chegou um e-mail que irrita.",
+    "hook2": "Espere dez segundos e releia.",
+    "pergunta": "Que mensagem de colega ou cliente tira você do sério, e o que examinaria nela antes de reagir?"
   },
   {
     "day": 355,
@@ -6337,7 +6629,8 @@
     ],
     "apply": "Errou no prazo ou na entrega? Reconheça, ajuste e retome a tarefa hoje, sem remoer.",
     "hook": "Errou no prazo ou na entrega.",
-    "hook2": "Reconheça, ajuste e retome."
+    "hook2": "Reconheça, ajuste e retome.",
+    "pergunta": "Qual falha recente de prazo ou entrega você ainda remói, e qual é o primeiro ajuste para retomar?"
   },
   {
     "day": 356,
@@ -6355,7 +6648,8 @@
     ],
     "apply": "Entregue a sua parte do projeto hoje, mesmo que ele não termine com você. Obra grande é coletiva.",
     "hook": "O projeto pode não terminar com você.",
-    "hook2": "Entregue a sua parte hoje."
+    "hook2": "Entregue a sua parte hoje.",
+    "pergunta": "Qual parte do seu projeto você pode concluir hoje, mesmo que outra pessoa termine o restante?"
   },
   {
     "day": 357,
@@ -6372,8 +6666,9 @@
       "#carater"
     ],
     "apply": "Aja como o profissional que quer ser: avise o atraso cedo, mesmo sem ser cobrado.",
-    "hook": "Ninguém precisa estar pronto para agir bem.",
-    "hook2": "Comece pela atitude de hoje."
+    "hook": "Vai atrasar a entrega e ninguém sabe.",
+    "hook2": "Avise cedo, mesmo sem cobrança.",
+    "pergunta": "Que atitude do profissional que você quer ser já cabe na sua rotina desta semana, mesmo sem cobrança?"
   },
   {
     "day": 358,
@@ -6391,7 +6686,8 @@
     ],
     "apply": "Mantenha a calma em uma reunião tensa hoje. À noite, anote onde o bom caráter apareceu.",
     "hook": "Reunião tensa é onde a calma se prova.",
-    "hook2": "À noite, anote como foi."
+    "hook2": "À noite, anote como foi.",
+    "pergunta": "Em qual reunião recente a sua calma falhou, e o que você faria diferente na próxima?"
   },
   {
     "day": 359,
@@ -6411,7 +6707,8 @@
     "original": "nullius boni sine socio iucunda possessio est.",
     "ref": "Cartas a Lucílio, 6.4",
     "hook": "Atalho guardado só para você vale menos.",
-    "hook2": "Compartilhe com a equipe."
+    "hook2": "Compartilhe com a equipe.",
+    "pergunta": "Que atalho ou lição da obra ou do projeto você guarda só para você, e a quem ensinaria primeiro?"
   },
   {
     "day": 360,
@@ -6429,7 +6726,8 @@
     ],
     "apply": "Na incerteza do projeto, faça a sua parte e dê o próximo passo possível, sem esperar garantia.",
     "hook": "Garantia o projeto não vai dar.",
-    "hook2": "Dê o próximo passo possível."
+    "hook2": "Dê o próximo passo possível.",
+    "pergunta": "Qual passo do projeto depende só de você, apesar da incerteza, e o que impede você de dá-lo hoje?"
   },
   {
     "day": 361,
@@ -6446,8 +6744,9 @@
       "#agora"
     ],
     "apply": "Para a meta que parece longe, escolha o primeiro passo disponível agora e dê-o ainda hoje.",
-    "hook": "A meta parece longe porque o começo é adiado.",
-    "hook2": "Dê o primeiro passo ainda hoje."
+    "hook": "A meta do trimestre parece longe demais.",
+    "hook2": "Dê o primeiro passo ainda hoje.",
+    "pergunta": "Qual meta do trimestre parece distante, e qual primeiro passo cabe no seu dia de hoje?"
   },
   {
     "day": 362,
@@ -6467,7 +6766,8 @@
     "original": "Hoc primum philosophia promittit, sensum communem, humanitatem et congregationem",
     "ref": "Cartas a Lucílio, 5.4",
     "hook": "Uma reunião inteira sem interromper.",
-    "hook2": "Mostre que entendeu, depois opine."
+    "hook2": "Mostre que entendeu, depois opine.",
+    "pergunta": "Em qual reunião recente você interrompeu alguém, e o que teria ouvido se tivesse esperado?"
   },
   {
     "day": 363,
@@ -6484,8 +6784,9 @@
       "#365diasestoicos"
     ],
     "apply": "Ninguém tira de você o jeito de agir no trabalho. Leve essa liberdade para o próximo ano.",
-    "hook": "Há uma coisa que ninguém tira de você.",
-    "hook2": "O seu jeito de agir."
+    "hook": "Chefe, prazo e cliente mudam; seu jeito não.",
+    "hook2": "Leve isso para o próximo ano.",
+    "pergunta": "Que escolha sua no trabalho continuaria igual mesmo se chefe, prazo e cliente mudassem no ano novo?"
   },
   {
     "day": 364,
@@ -6502,8 +6803,9 @@
       "#365diasestoicos"
     ],
     "apply": "Mande hoje uma mensagem de agradecimento a um colega ou chefe que ajudou você este ano.",
-    "hook": "O ano não se fez só com o seu esforço.",
-    "hook2": "Agradeça a alguém pelo nome."
+    "hook": "Um colega ou chefe ajudou você este ano.",
+    "hook2": "Mande o agradecimento hoje.",
+    "pergunta": "Qual colega ou chefe ajudou você de verdade este ano, e o que você escreveria a essa pessoa?"
   },
   {
     "day": 365,
@@ -6520,7 +6822,8 @@
       "#365dias"
     ],
     "apply": "Escolha três princípios para guiar suas decisões no trabalho do próximo ano e anote na agenda.",
-    "hook": "Você caminhou um ano com os estoicos.",
-    "hook2": "Escolha três princípios e siga."
+    "hook": "A agenda do próximo ano ainda está vazia.",
+    "hook2": "Escolha três princípios e siga.",
+    "pergunta": "Quais três princípios você anotaria na agenda para decidir melhor no trabalho do próximo ano?"
   }
 ]

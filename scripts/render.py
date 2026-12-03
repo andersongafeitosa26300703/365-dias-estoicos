@@ -123,7 +123,58 @@ def render_with_apply(entry, out_path):
     return out_path
 
 
+def render_cartao_trabalho(entry, out_path):
+    """Cartao unico com a situacao de trabalho na frente: gancho, depois a citacao como apoio e, por fim, o 'No trabalho'."""
+    t = THEMES["dark" if entry["day"] % 2 else "light"]
+    BG, GOLD, TEXT, MUTED = t["bg"], t["accent"], t["text"], t["muted"]
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    max_w = W - 2 * 110
+
+    d.rectangle([40, 40, W - 40, H - 40], outline=GOLD, width=2)
+    centered(d, 100, "365 DIAS ESTOICOS", load_font(FONT_CANDIDATES, 28), GOLD)
+    d.line([(W / 2 - 40, 160), (W / 2 + 40, 160)], fill=GOLD, width=2)
+
+    # 1) Gancho: situacao de trabalho (chamada do perfil, nao e citacao)
+    hf, hlines, hlh = fit_block(d, entry["hook"], FONT_CANDIDATES, max_w, 200, 76, 48, spacing=1.2)
+    y = 215
+    for ln in hlines:
+        centered(d, y, ln, hf, TEXT)
+        y += hlh
+    if entry.get("hook2"):
+        h2f, h2lines, h2lh = fit_block(d, entry["hook2"], FONT_ITALIC_CANDIDATES, max_w, 130, 62, 40, spacing=1.2)
+        y += 10
+        for ln in h2lines:
+            centered(d, y, ln, h2f, GOLD)
+            y += h2lh
+    d.line([(W / 2 - 60, 570), (W / 2 + 60, 570)], fill=GOLD, width=2)
+
+    # 2) A citacao como apoio
+    qf, qlines, qlh = fit_block(d, f"\u201c{entry['quote']}\u201d", FONT_ITALIC_CANDIDATES, max_w, 240, 48, 30, spacing=1.3)
+    y = 600 + (240 - len(qlines) * qlh) / 2
+    for ln in qlines:
+        centered(d, y, ln, qf, TEXT)
+        y += qlh
+    centered(d, 862, entry["author"].upper(), load_font(FONT_CANDIDATES, 30), GOLD)
+
+    # 3) No trabalho
+    d.line([(W / 2 - 60, 925), (W / 2 + 60, 925)], fill=GOLD, width=2)
+    spaced(d, 955, "NO TRABALHO", load_font(FONT_CANDIDATES, 24), GOLD, 7)
+    af, alines, alh = fit_block(d, entry["apply"], FONT_CANDIDATES, max_w - 20, 205, 38, 26, spacing=1.35)
+    y = 995 + (205 - len(alines) * alh) / 2
+    for ln in alines:
+        centered(d, y, ln, af, TEXT)
+        y += alh
+
+    centered(d, H - 105, HANDLE, load_font(FONT_CANDIDATES, 26), MUTED)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path, "JPEG", quality=95)
+    return out_path
+
+
 def render(entry, out_path):
+    if entry.get("pergunta") and entry.get("hook") and entry.get("apply"):
+        return render_cartao_trabalho(entry, out_path)
     if entry.get("apply"):
         return render_with_apply(entry, out_path)
     # dias impares: fundo escuro; pares: fundo claro (grade alternada, como os perfis grandes do nicho)

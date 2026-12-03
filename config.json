@@ -3,5 +3,7 @@
   "reels": true,
   "narracao": false,
   "carrossel": true,
-  "narracao_formato": "carrossel"
+  "narracao_formato": "carrossel",
+  "feed_alterna_a_partir_do_dia": 63,
+  "narracao_curta_a_partir_do_dia": 63
 }

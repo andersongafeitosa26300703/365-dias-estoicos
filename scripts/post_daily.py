@@ -51,14 +51,30 @@ def today_number(cfg):
     return (datetime.now(TZ).date() - start).days + 1
 
 
+def feed_cartao_unico(entry):
+    """Teste A/B do feed: a partir de feed_alterna_a_partir_do_dia, os dias impares saem em cartao unico e os pares em carrossel."""
+    inicio = load_config().get("feed_alterna_a_partir_do_dia")
+    return bool(inicio and entry["day"] >= inicio and entry["day"] % 2 == 1)
+
+
 def usa_carrossel(entry):
-    return bool(load_config().get("carrossel") and entry.get("hook"))
+    return bool(load_config().get("carrossel") and entry.get("hook") and not feed_cartao_unico(entry))
 
 
 def build_caption(entry):
     tags = " ".join(entry["hashtags"])
+    gancho = " ".join(x for x in (entry.get("hook"), entry.get("hook2")) if x)
+    if entry.get("pergunta") and gancho:
+        # Formato novo (carrossel ou cartao unico): abre com a situacao de trabalho e fecha com uma pergunta de reflexao
+        return "\n\n".join([
+            gancho,
+            entry["reflection"],
+            f"— {entry['author']}",
+            entry["pergunta"],
+            "Envie para quem precisa ler isto hoje. Salve para reler. \U0001F3DB️",
+            tags,
+        ])
     if usa_carrossel(entry):
-        gancho = " ".join(x for x in (entry["hook"], entry.get("hook2")) if x)
         return "\n\n".join([
             gancho,
             entry["reflection"],
