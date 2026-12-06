@@ -190,12 +190,32 @@ def cmd_prepare(day, entry):
             print(f"Dia {day}: carrossel com {len(laminas)} laminas")
         except Exception as e:  # noqa: BLE001
             print(f"[carrossel] nao foi possivel gerar as laminas do dia {day} (sai a imagem unica): {e}")
+    cfg = load_config()
+    if usa_carrossel(entry) and cfg.get("story_carrossel"):
+        try:
+            from reel_carrossel import story_laminas
+
+            sl = story_laminas(entry, POSTS_DIR, f"story-{day:03d}")
+            print(f"Dia {day}: Story em carrossel com {len(sl)} quadros")
+        except Exception as e:  # noqa: BLE001
+            print(f"[story] nao foi possivel gerar os quadros do carrossel do dia {day} (sai o Story de sempre): {e}")
     meta_reel = REELS_DIR / f"dia-{day:03d}.json"
     narrado_pronto = meta_reel.exists() and json.loads(meta_reel.read_text(encoding="utf-8")).get("narrado")
     if narrado_pronto:
         print(f"Dia {day}: video narrado ja gerado; mantido no lugar do Reel de sempre.")
-    elif load_config().get("reels"):
+    elif cfg.get("reels"):
         # Falha de Reel nunca pode impedir o post do dia: avisa e segue
+        if usa_carrossel(entry) and cfg.get("reel_carrossel"):
+            try:
+                from reel_carrossel import CAPA_MS, reel_carrossel_mudo
+
+                mp4, segundos = reel_carrossel_mudo(entry, REELS_DIR / f"dia-{day:03d}.mp4")
+                (REELS_DIR / f"dia-{day:03d}.json").write_text(
+                    json.dumps({"duracao_s": round(segundos, 1), "capa_ms": CAPA_MS, "formato": "carrossel"}), encoding="utf-8")
+                print(f"Dia {day}: Reel do carrossel de {segundos:.0f} s em {mp4}")
+                return
+            except Exception as e:  # noqa: BLE001
+                print(f"[reel] carrossel falhou ({e}); gerando o Reel de sempre")
         try:
             from reel import reel  # so exige ffmpeg quando os Reels estao ligados
 
@@ -268,7 +288,9 @@ def save_posted(posted):
 def cmd_publish(day, entry):
     posted = load_posted()
     rec = posted.get(str(day), {})
-    feed_done, story_done = bool(rec.get("media_id")), bool(rec.get("story_media_id"))
+    feed_done = bool(rec.get("media_id"))
+    # Story em carrossel so conta como feito quando todos os quadros sairam ("story_completo")
+    story_done = bool(rec.get("story_media_id")) and (not rec.get("story_media_ids") or bool(rec.get("story_completo")))
     if feed_done and story_done:
         print(f"Dia {day} ja foi publicado (feed e Story); nada a fazer.")
         return
@@ -302,14 +324,33 @@ def cmd_publish(day, entry):
         print(f"Dia {day} publicado no feed: media_id={media_id}")
 
     if not story_done:
+        quadros = sorted(POSTS_DIR.glob(f"story-{day:03d}-[1-9].jpg")) if usa_carrossel(entry) and load_config().get("story_carrossel") else []
         try:
-            surl = image_url(f"story-{day:03d}.jpg")
-            wait_public(surl)
-            story_id = create_and_publish(user_id, token, image_url=surl, media_type="STORIES")
-            rec["story_media_id"] = story_id
-            posted[str(day)] = rec
-            save_posted(posted)
-            print(f"Dia {day} publicado no Story: media_id={story_id}")
+            if quadros:
+                # Story em carrossel: um Story por lamina, na ordem; grava cada um ao publicar (retomavel)
+                ids = rec.get("story_media_ids", [])
+                for k, quadro in enumerate(quadros):
+                    if k < len(ids):
+                        continue
+                    surl = image_url(quadro.name)
+                    wait_public(surl)
+                    ids.append(create_and_publish(user_id, token, image_url=surl, media_type="STORIES"))
+                    rec["story_media_ids"] = ids
+                    rec["story_media_id"] = ids[0]
+                    posted[str(day)] = rec
+                    save_posted(posted)
+                rec["story_completo"] = True
+                posted[str(day)] = rec
+                save_posted(posted)
+                print(f"Dia {day} publicado no Story: {len(ids)} quadros")
+            else:
+                surl = image_url(f"story-{day:03d}.jpg")
+                wait_public(surl)
+                story_id = create_and_publish(user_id, token, image_url=surl, media_type="STORIES")
+                rec["story_media_id"] = story_id
+                posted[str(day)] = rec
+                save_posted(posted)
+                print(f"Dia {day} publicado no Story: media_id={story_id}")
         except RuntimeError as e:
             # O feed ja saiu; falha no Story so avisa (exit 1 no fim, depois de registrar o feed)
             print(f"[story] FALHOU (o feed do dia {day} ja foi publicado): {e}")

@@ -85,46 +85,95 @@ def _blocos(entry):
     return blocos
 
 
-def reel_carrossel(entry, audio, destino):
-    """Monta o MP4. Devolve (caminho, duracao_s)."""
+def _laminas_sem_arraste(entry, pasta):
+    """Renderiza as laminas do carrossel sem o 'ARRASTE →' (que nao faz sentido em video nem em Story)."""
     import carrossel as car
-    from PIL import Image
 
     orig = car.centered
 
-    def sem_arraste(d, y, texto, *a, **k):  # o "ARRASTE →" da 1a lamina nao faz sentido num video
+    def sem_arraste(d, y, texto, *a, **k):
         if str(texto).strip().startswith("ARRASTE"):
             return None
         return orig(d, y, texto, *a, **k)
 
     car.centered = sem_arraste
     try:
-        with tempfile.TemporaryDirectory() as tmp:
-            laminas = car.render_carrossel(entry, Path(tmp), "lamina")
-            n = len(laminas)
-            ini = inicios_das_laminas(audio, entry, n)
-            total = _duracao(audio) + ATRASO + 1.0
-            segs = [ini[i + 1] - ini[i] for i in range(n - 1)] + [total - ini[-1]]
-
-            cmd = ["ffmpeg", "-v", "error", "-y"]
-            filtros = []
-            for i, lam in enumerate(laminas):
-                cor = "0x%02x%02x%02x" % Image.open(lam).convert("RGB").getpixel((4, 4))
-                d = segs[i] + (FADE if i < n - 1 else 0)
-                cmd += ["-loop", "1", "-framerate", "30", "-t", f"{d:.3f}", "-i", str(lam)]
-                filtros.append(f"[{i}:v]scale=1080:1350,pad=1080:1920:0:285:color={cor},format=yuv420p,setsar=1[v{i}]")
-            ult = "v0"
-            for k in range(1, n):
-                filtros.append(f"[{ult}][v{k}]xfade=transition=fade:duration={FADE}:offset={ini[k]:.3f}[x{k}]")
-                ult = f"x{k}"
-            Path(destino).parent.mkdir(parents=True, exist_ok=True)
-            cmd += ["-i", str(audio), "-filter_complex", ";".join(filtros), "-map", f"[{ult}]", "-map", f"{n}:a",
-                    "-af", f"adelay={int(ATRASO * 1000)}|{int(ATRASO * 1000)},apad=pad_dur=1",
-                    "-c:v", "libx264", "-crf", "23", "-preset", "medium", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(destino)]
-            r = subprocess.run(cmd, capture_output=True, text=True)
-            if r.returncode != 0:
-                raise RuntimeError(f"ffmpeg falhou: {r.stderr[-400:]}")
+        return car.render_carrossel(entry, Path(pasta), "lamina")
     finally:
         car.centered = orig
+
+
+def _montar(laminas, ini, total, entrada_audio, filtro_audio, destino):
+    """ffmpeg: laminas 1080x1350 centradas em 1080x1920, troca com fade nos instantes `ini`, audio dado."""
+    from PIL import Image
+
+    n = len(laminas)
+    segs = [ini[i + 1] - ini[i] for i in range(n - 1)] + [total - ini[-1]]
+    cmd = ["ffmpeg", "-v", "error", "-y"]
+    filtros = []
+    for i, lam in enumerate(laminas):
+        cor = "0x%02x%02x%02x" % Image.open(lam).convert("RGB").getpixel((4, 4))
+        d = segs[i] + (FADE if i < n - 1 else 0)
+        cmd += ["-loop", "1", "-framerate", "30", "-t", f"{d:.3f}", "-i", str(lam)]
+        filtros.append(f"[{i}:v]scale=1080:1350,pad=1080:1920:0:285:color={cor},format=yuv420p,setsar=1[v{i}]")
+    ult = "v0"
+    for k in range(1, n):
+        filtros.append(f"[{ult}][v{k}]xfade=transition=fade:duration={FADE}:offset={ini[k]:.3f}[x{k}]")
+        ult = f"x{k}"
+    Path(destino).parent.mkdir(parents=True, exist_ok=True)
+    cmd += entrada_audio + ["-filter_complex", ";".join(filtros), "-map", f"[{ult}]", "-map", f"{n}:a"] + filtro_audio + [
+        "-c:v", "libx264", "-crf", "23", "-preset", "medium", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(destino)]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"ffmpeg falhou: {r.stderr[-400:]}")
+
+
+def reel_carrossel(entry, audio, destino):
+    """Monta o MP4 narrado. Devolve (caminho, duracao_s)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        laminas = _laminas_sem_arraste(entry, tmp)
+        ini = inicios_das_laminas(audio, entry, len(laminas))
+        total = _duracao(audio) + ATRASO + 1.0
+        _montar(laminas, ini, total, ["-i", str(audio)],
+                ["-af", f"adelay={int(ATRASO * 1000)}|{int(ATRASO * 1000)},apad=pad_dur=1"], destino)
     return Path(destino), _duracao(destino)
+
+
+CPS = 15.0      # velocidade de leitura usada para dar tempo a cada lamina (caracteres por segundo)
+MIN_LAMINA = 4.0
+
+
+def reel_carrossel_mudo(entry, destino):
+    """Reel sem voz: as laminas do carrossel trocam no ritmo de leitura, com o som ambiente do dia (reel._audio).
+    Devolve (caminho, duracao_s)."""
+    from reel import _audio
+
+    with tempfile.TemporaryDirectory() as tmp:
+        laminas = _laminas_sem_arraste(entry, tmp)
+        blocos = _blocos(entry)
+        tempos = [max(MIN_LAMINA, len(blocos[k]) / CPS) if k < len(blocos) else MIN_LAMINA for k in range(len(laminas))]
+        ini = [0.0]
+        for t in tempos[:-1]:
+            ini.append(ini[-1] + t)
+        total = ini[-1] + tempos[-1] + 1.0
+        entrada, filtro = _audio(entry, total)
+        _montar(laminas, ini, total, entrada, filtro, destino)
+    return Path(destino), _duracao(destino)
+
+
+def story_laminas(entry, pasta, prefixo):
+    """Laminas do carrossel em 1080x1920 para Stories (uma por Story, na ordem). Grava prefixo-1.jpg... e devolve os caminhos."""
+    from PIL import Image
+
+    pasta = Path(pasta)
+    saidas = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for k, lam in enumerate(_laminas_sem_arraste(entry, tmp), 1):
+            img = Image.open(lam).convert("RGB")
+            tela = Image.new("RGB", (1080, 1920), img.getpixel((4, 4)))
+            tela.paste(img.resize((1080, 1350)), (0, 285))
+            p = pasta / f"{prefixo}-{k}.jpg"
+            tela.save(p, "JPEG", quality=95)
+            saidas.append(p)
+    return saidas

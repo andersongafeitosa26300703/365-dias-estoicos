@@ -89,3 +89,11 @@ Decididas em 2026-12-03 depois de comparar com os maiores perfis estoicos e com 
 - O agendador do GitHub pode atrasar de alguns minutos até ~30 min em horários de pico. Se precisar de hora exata, dá para trocar por outro agendador.
 - Se uma execução falhar, o GitHub envia e-mail. Para reenviar um dia: Run workflow com o campo `day`.
 - Fonte: EB Garamond (licença OFL, ver `fonts/OFL.txt`).
+
+## Mudancas a partir do dia 66 (decisao de 2026-12-06)
+
+- Fim da narracao por voz (a voz nao aumentou o engajamento). Rotina de video narrado desligada; `"narracao": false`.
+- Feed: carrossel todos os dias (fim da alternancia com cartao unico: `feed_alterna_a_partir_do_dia` removido).
+- Story: o carrossel vira uma sequencia de Stories, um por lamina (`"story_carrossel": true`; `story-DDD-N.jpg`).
+- Reel: as laminas do carrossel trocam no ritmo de leitura, com som ambiente e sem voz (`"reel_carrossel": true`; `reel_carrossel_mudo`).
+- Se algo falhar, cai no Story/Reel de sempre.
