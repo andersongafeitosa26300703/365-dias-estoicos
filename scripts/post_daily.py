@@ -205,6 +205,17 @@ def cmd_prepare(day, entry):
         print(f"Dia {day}: video narrado ja gerado; mantido no lugar do Reel de sempre.")
     elif cfg.get("reels"):
         # Falha de Reel nunca pode impedir o post do dia: avisa e segue
+        if cfg.get("reel_estatico"):
+            try:
+                from reel import reel_estatico
+
+                mp4, segundos, capa_ms = reel_estatico(entry, REELS_DIR / f"dia-{day:03d}.mp4")
+                (REELS_DIR / f"dia-{day:03d}.json").write_text(
+                    json.dumps({"duracao_s": round(segundos, 1), "capa_ms": capa_ms, "formato": "estatico"}), encoding="utf-8")
+                print(f"Dia {day}: Reel estatico de {segundos:.0f} s em {mp4}")
+                return
+            except Exception as e:  # noqa: BLE001
+                print(f"[reel] estatico falhou ({e}); gerando o Reel de sempre")
         if usa_carrossel(entry) and cfg.get("reel_carrossel"):
             try:
                 from reel_carrossel import CAPA_MS, reel_carrossel_mudo
