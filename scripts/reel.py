@@ -185,3 +185,24 @@ if __name__ == "__main__":
     entry = next(e for e in json.loads((ROOT / "data" / "calendar.json").read_text(encoding="utf-8")) if e["day"] == dia)
     destino = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "output" / f"reel-{dia:03d}.mp4"
     print(reel(entry, destino))
+
+
+def reel_estatico(entry, destino, segundos=12.0):
+    """Reel estatico: uma unica imagem (a do Story do dia, com todo o texto visivel) por `segundos`, com o som ambiente.
+    Devolve (caminho, duracao_s, instante_da_capa_ms)."""
+    import tempfile
+
+    from render import render_story
+
+    with tempfile.TemporaryDirectory() as tmp:
+        img = Path(tmp) / "quadro.jpg"
+        render_story(entry, img)
+        entrada, filtro = _audio(entry, segundos)
+        Path(destino).parent.mkdir(parents=True, exist_ok=True)
+        cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{segundos:.2f}", "-i", str(img)] + entrada + [
+            "-map", "0:v", "-map", "1:a"] + filtro + ["-c:v", "libx264", "-crf", "23", "-preset", "medium", "-pix_fmt", "yuv420p",
+            "-vf", "scale=1080:1920,setsar=1", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(destino)]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0:
+            raise RuntimeError(f"ffmpeg falhou: {r.stderr[-400:]}")
+    return Path(destino), segundos, 1000

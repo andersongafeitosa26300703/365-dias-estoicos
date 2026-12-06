@@ -95,5 +95,5 @@ Decididas em 2026-12-03 depois de comparar com os maiores perfis estoicos e com 
 - Fim da narracao por voz (a voz nao aumentou o engajamento). Rotina de video narrado desligada; `"narracao": false`.
 - Feed: carrossel todos os dias (fim da alternancia com cartao unico: `feed_alterna_a_partir_do_dia` removido).
 - Story: o carrossel vira uma sequencia de Stories, um por lamina (`"story_carrossel": true`; `story-DDD-N.jpg`).
-- Reel: as laminas do carrossel trocam no ritmo de leitura, com som ambiente e sem voz (`"reel_carrossel": true`; `reel_carrossel_mudo`).
+- Reel: estatico, uma unica imagem (a do Story, texto todo visivel) por 12 s com som ambiente e sem voz (`"reel_estatico": true`; `reel.reel_estatico`). O Reel de laminas (`reel_carrossel_mudo`) fica disponivel com `"reel_carrossel": true`.
 - Se algo falhar, cai no Story/Reel de sempre.
