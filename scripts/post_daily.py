@@ -71,7 +71,7 @@ def build_caption(entry):
             entry["reflection"],
             f"— {entry['author']}",
             entry["pergunta"],
-            "Envie para quem precisa ler isto hoje. Salve para reler. \U0001F3DB️",
+            "Envie para quem precisa ler isto hoje. Salve para reler. A série completa, dia a dia, está no perfil. \U0001F3DB️",
             tags,
         ])
     if usa_carrossel(entry):
