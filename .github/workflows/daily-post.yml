@@ -23,7 +23,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Teste de horario: o post sai a partir das 19h de Brasilia. Disparos manuais/externos fora da janela (ex.: o das 07:00 UTC,
+  # 04h em Brasilia) terminam sem publicar. Janela: 19h a 02h59 (a madrugada cobre atraso do cron do GitHub). Com o campo "day"
+  # preenchido, publica a qualquer hora.
+  janela:
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.j.outputs.ok }}
+    steps:
+      - id: j
+        env:
+          DIA: ${{ github.event.inputs.day }}
+        run: |
+          h=$(TZ=America/Sao_Paulo date +%H); h=$((10#$h))
+          if [ -n "$DIA" ] || [ "$h" -ge 19 ] || [ "$h" -lt 3 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Fora da janela de postagem (hora em Brasilia: $h); nada a fazer."; fi
+
   post:
+    needs: janela
+    if: needs.janela.outputs.ok == 'true'
     runs-on: ubuntu-latest
     env:
       DAY_ARG: ${{ github.event.inputs.day && format('--day {0}', github.event.inputs.day) || '' }}
