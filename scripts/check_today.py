@@ -20,6 +20,13 @@ def main():
     ap.add_argument("--day", type=int)
     args = ap.parse_args()
 
+    # O post do dia sai a partir das 19h (Brasilia). Antes das 20h o dia de hoje ainda nao tem post e o cron do GitHub
+    # atrasa horas: sem esta guarda, a conferencia atrasada falhava e mandava e-mail de alarme falso.
+    agora = datetime.now(TZ)
+    if not args.day and agora.hour < 20:
+        print(f"Sao {agora:%H:%M} em Brasilia (antes das 20h): o post do dia ainda nao era devido; nada a conferir.")
+        return
+
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     start = datetime.strptime(cfg["start_date"], "%Y-%m-%d").date()
     day = args.day or (datetime.now(TZ).date() - start).days + 1
